@@ -1,0 +1,2 @@
+# Satellite indices
+reservoir_satellite_indices.csv is the wide site-month table; reservoir_satellite_indices_long.csv is the sensor-month table. The original extraction script writes satellite_indices.csv and satellite_indices_long.csv respectively. Fields include site, month, available_date, sensor status, coverage percentage and the six features described in the main README. PASS means at least 90% polygon coverage; LOW_COVERAGE leaves feature values missing. The long table contains 1566 rows (1365 PASS, 201 LOW_COVERAGE). The wide table contains 810 rows.
