@@ -48,6 +48,9 @@ Some files also contain the helper columns YEAR and DOY (day of the year). These
 | Ravi | Sidhnai | 30.57219 | 72.15742 |
 | Sutlej | Sulemanki | 30.37811 | 73.86636 |
 | Sutlej | Islam | 29.82704 | 72.54905 |
+| Gobind Sagar-Bhakra | 31.38855077 | 76.53720479 |
+| Pong | 31.99344125 | 76.05174080 |
+| Thein-Ranjit Sagar | 32.48447018 | 75.76540312 |
 
 Coordinates are the project-selected Google Maps coordinates of each point, the same as in the reservoir and river discharge dataset.
 
