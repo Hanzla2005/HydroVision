@@ -6,7 +6,7 @@ This HydroVision dataset provides daily weather data for the same 17 Pakistan mo
 
 | Item | Details |
 |---|---|
-| Source | [NASA POWER](https://power.larc.nasa.gov/) (Prediction of Worldwide Energy Resources), NASA Langley Research Center |
+| Source | [NASA POWER](https://power.larc.nasa.gov/) |
 | Underlying model | MERRA-2 reanalysis (NASA GMAO) |
 | Period | 1982–2025 |
 | Frequency | Daily |
