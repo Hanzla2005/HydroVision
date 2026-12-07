@@ -1,0 +1,8 @@
+earthengine-api
+requests
+numpy
+pillow
+shapely
+pyproj
+pandas
+openpyxl
