@@ -16,6 +16,25 @@ This HydroVision dataset provides daily weather data for the same 17 Pakistan mo
 
 NASA POWER is a free, openly available service. Its daily meteorological data starts on 1 January 1981 and is kept close to real time. Values are model-based (reanalysis), not readings from a ground weather station, and each value represents the average of a grid cell. Stations that lie close together can fall in the same grid cell and may therefore show very similar values.
 
+## Data Shape
+
+**Data shape: 17 stations in 5 Excel files, one sheet per station.**
+
+| File | Stations (sheets) |
+|---|---|
+| Chenab | 4 |
+| Indus | 7 |
+| Jhelum | 2 |
+| Ravi | 2 |
+| Sutlej | 2 |
+
+- **Columns:** each sheet has 4 columns: `Date`, `RH2M` (humidity), `T2M` (temperature) and `Rain`.
+- **Rows:** 16,337 daily rows per station, from 1 Jan 1982 to 23 Sep 2026.
+- **Longer sheets:** Qadirabad, Tarbela and Mangla have 16,359 rows. They run about three weeks longer, to mid-October 2026.
+- **Common period:** the notebook trims every station to the same end date, so each station ends up with the same 16,333 days. This is the "16,333 days" in the hyperparameters file.
+- **Total size:** about 16,300 days × 17 stations, roughly 277,000 daily records, with 3 weather values each.
+- **Model input:** after windowing, each training example is a history of up to 120 days × 5 features (log rain, temperature, humidity, and sin/cos of the time of year). Its labels are the rain 7, 15 and 21 days ahead.
+
 ## Parameters
 
 | Column | Description | Unit |
