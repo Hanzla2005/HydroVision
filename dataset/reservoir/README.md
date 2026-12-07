@@ -27,7 +27,7 @@ Reservoir level parameters apply to the six reservoir storage points. The remain
 ## Monitoring locations
 
 | Country | River | Point | Latitude | Longitude |
-|---|---|---:|---:|
+|---|--- | --- |---:|---:|
 | Pakistan | Indus | Tarbela | 34.08970 | 72.69698 |
 | Pakistan | Indus | Kalabagh | 32.92017 | 71.51907 |
 | Pakistan | Indus | Chashma | 32.43677 | 71.38021 |
