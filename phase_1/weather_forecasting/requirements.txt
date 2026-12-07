@@ -1,0 +1,21 @@
+# Weather / rainfall forecasting (LSTM, BiLSTM, RNN, GRU) - HydroVision FYP
+# Versions are not pinned because the exact versions used in training were not
+# available. To pin them, run this in the Colab notebook that did the training:
+#     !pip freeze | grep -iE "tensorflow|keras|numpy|pandas|scikit-learn|scipy|matplotlib|seaborn|openpyxl|plotly"
+# and replace the lines below with the output.
+
+# Data handling
+numpy
+pandas
+openpyxl        # read the .xlsx river files (one sheet per station)
+scipy
+
+# Machine learning
+scikit-learn    # scaling, train/test split, metrics
+tensorflow      # includes Keras: LSTM, Bidirectional LSTM, SimpleRNN, GRU
+
+# Charts
+matplotlib
+seaborn
+plotly
+
