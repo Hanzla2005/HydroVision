@@ -10,7 +10,7 @@ This HydroVision dataset provides daily weather data for the same 17 Pakistan mo
 | Underlying model | MERRA-2 reanalysis (NASA GMAO) |
 | Period | 1982–2025 |
 | Frequency | Daily |
-| Points | 17 (Pakistan) |
+| Points | 17 (Pakistan) and 3 (India) |
 | Spatial resolution | 0.5° latitude × 0.625° longitude (about 50 km grid) |
 | Date format | DD/MM/YYYY |
 
