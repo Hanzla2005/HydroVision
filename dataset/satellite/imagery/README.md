@@ -1,0 +1,2 @@
+# Satellite imagery
+Images are generated locally using the extraction script. The included quality_log.csv records the original run: 1477 accepted, 87 low coverage, 2 errors. Each accepted sensor-month has Colorful Image, Processed Image, Valid Mask and Metadata folders under site/sensor/year. The PNG filename is site_YYYY-MM_sensor.png. The S1 colorful image is actually grayscale replicated to RGB. See the main README for resolution and processing details. Raw imagery is not committed.
