@@ -29,28 +29,28 @@ Some files also contain the helper columns YEAR and DOY (day of the year). These
 
 ## Monitoring locations
 
-| River file | Point | Latitude | Longitude |
-|---|---|---|---|
-| Indus | Tarbela | 34.08970 | 72.69698 |
-| Indus | Kalabagh | 32.92017 | 71.51907 |
-| Indus | Chashma | 32.43677 | 71.38021 |
-| Indus | Taunsa | 30.51295 | 70.84837 |
-| Indus | Guddu | 28.41889 | 69.71328 |
-| Indus | Sukkur | 27.68022 | 68.84562 |
-| Indus | Kotri | 25.44246 | 68.31661 |
-| Jhelum | Mangla | 33.14179 | 73.64290 |
-| Jhelum | Rasul | 32.68291 | 73.51828 |
-| Chenab | Marala | 32.67244 | 74.46438 |
-| Chenab | Qadirabad | 32.31987 | 73.68616 |
-| Chenab | Trimmu | 31.14500 | 72.13000 |
-| Chenab | Panjnad | 29.34662 | 71.02019 |
-| Ravi | Balloki | 31.18996 | 73.88617 |
-| Ravi | Sidhnai | 30.57219 | 72.15742 |
-| Sutlej | Sulemanki | 30.37811 | 73.86636 |
-| Sutlej | Islam | 29.82704 | 72.54905 |
-| Sutlej - India | Gobind Sagar-Bhakra | 31.38855077 | 76.53720479 |
-| Beas - India | Pong | 31.99344125 | 76.05174080 |
-| Ravi - India | Thein-Ranjit Sagar | 32.48447018 | 75.76540312 |
+| Country | River | Point | Latitude | Longitude |
+|---|--- | --- |---:|---:|
+| Pakistan | Indus | Tarbela | 34.08970 | 72.69698 |
+| Pakistan | Indus | Kalabagh | 32.92017 | 71.51907 |
+| Pakistan | Indus | Chashma | 32.43677 | 71.38021 |
+| Pakistan | Indus | Taunsa | 30.51295 | 70.84837 |
+| Pakistan | Indus | Guddu | 28.41889 | 69.71328 |
+| Pakistan | Indus |Sukkur | 27.68022 | 68.84562 |
+| Pakistan | Indus | Kotri | 25.44246 | 68.31661 |
+| Pakistan | Jhelum | Mangla | 33.14179 | 73.64290 |
+| Pakistan | Jhelum | Rasul | 32.68291 | 73.51828 |
+| Pakistan | Chenab | Marala | 32.67244 | 74.46438 |
+| Pakistan | Chenab | Qadirabad | 32.31987 | 73.68616 |
+| Pakistan | Chenab | Trimmu | 31.14500 | 72.13000 |
+| Pakistan | Chenab | Panjnad | 29.34662 | 71.02019 |
+| Pakistan | Ravi | Balloki | 31.18996 | 73.88617 |
+| Pakistan | Ravi | Sidhnai | 30.57219 | 72.15742 |
+| Pakistan | Sutlej | Sulemanki | 30.37811 | 73.86636 |
+| Pakistan | Sutlej |Islam | 29.82704 | 72.54905 |
+| India | Sutlej | Gobind Sagar-Bhakra | 31.38855077 | 76.53720479 |
+| India | Beas | Pong | 31.99344125 | 76.05174080 |
+| India | Ravi |Thein-Ranjit Sagar | 32.48447018 | 75.76540312 |
 
 Coordinates are the project-selected Google Maps coordinates of each point, the same as in the reservoir and river discharge dataset.
 
