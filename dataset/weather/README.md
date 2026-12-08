@@ -1,6 +1,6 @@
 # River Basin Weather Dataset
 
-This HydroVision dataset provides daily weather data for the same 17 Pakistan monitoring points used in the reservoir and river discharge dataset. It supports rainfall forecasting and flood prediction across the Indus Basin rivers (Indus, Jhelum, Chenab, Ravi and Sutlej).
+This HydroVision dataset provides daily weather data for the same 17 Pakistan monitoring points and 3 Indian points used in the reservoir and river discharge dataset. It supports rainfall forecasting and flood prediction across the Indus Basin rivers (Indus, Jhelum, Chenab, Ravi and Sutlej).
 
 ## Data source and coverage
 
@@ -25,8 +25,8 @@ NASA POWER is a free, openly available service. Its daily meteorological data st
 | Chenab | 4 |
 | Indus | 7 |
 | Jhelum | 2 |
-| Ravi | 2 |
-| Sutlej | 2 |
+| Ravi | 3 |
+| Sutlej | 3 |
 
 - **Columns:** each sheet has 4 columns: `Date`, `RH2M` (humidity), `T2M` (temperature) and `Rain`.
 - **Rows:** 16,337 daily rows per station, from 1 Jan 1982 to 23 Sep 2026.
