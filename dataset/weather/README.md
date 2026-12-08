@@ -18,7 +18,7 @@ NASA POWER is a free, openly available service. Its daily meteorological data st
 
 ## Data Shape
 
-**Data shape: 17 stations in 5 Excel files, one sheet per station.**
+**Data shape: 17 stations in 5 Excel files, one sheet per station (Pakistan) and 3 Indian stations.**
 
 | File | Stations (sheets) |
 |---|---|
@@ -27,6 +27,7 @@ NASA POWER is a free, openly available service. Its daily meteorological data st
 | Jhelum | 2 |
 | Ravi | 3 |
 | Sutlej | 3 |
+| Beas | 1 |
 
 - **Columns:** each sheet has 4 columns: `Date`, `RH2M` (humidity), `T2M` (temperature) and `Rain`.
 - **Rows:** 16,337 daily rows per station, from 1 Jan 1982 to 23 Sep 2026.
