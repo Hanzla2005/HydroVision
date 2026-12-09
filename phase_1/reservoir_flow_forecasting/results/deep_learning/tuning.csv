@@ -1,0 +1,613 @@
+configuration,fold,country,parameter,model,candidate,parameters,validation_macro_endpoint_mae,best_epoch,epochs_run,early_stop_validation_mae,fit_and_validation_seconds,parameter_count,selected
+A,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",0.9040360214303725,2,7,0.9040360214303725,1.6023639000486583,4839,True
+A,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",0.9402876573913465,3,8,0.9402876573913465,8.481241799890995,51143,False
+A,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",0.8563420200916657,1,6,0.8563420200916657,2.3950585001148283,3687,True
+A,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",0.8946023929813388,2,7,0.8946023929813388,10.17247170000337,38471,False
+A,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",0.960302141521853,11,16,0.960302141521853,13.919070200063288,16071,False
+A,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",0.8918488489541999,19,20,0.8918488489541999,37.13912840001285,49543,True
+A,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",0.6956932169335133,14,19,0.6956932169335133,1.6185322001110762,24838,True
+A,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",0.827535609724181,6,11,0.827535609724181,1.6609630999155343,98889,False
+A,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",1.0257052943881455,19,20,1.0257052943881455,0.7855378999374807,644,True
+A,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",1.1937514510651583,19,20,1.1937514510651583,0.7616596000734717,644,False
+A,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",0.7877582361061674,13,18,0.7877582361061674,7.9005477000027895,12135,True
+A,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",0.8106814162397699,17,20,0.8106814162397699,16.07473240001127,42055,False
+A,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",16756.01165932392,8,13,17257.496153579632,5.744641600176692,4839,False
+A,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",16633.27772147959,18,20,17101.769370096987,42.1286218999885,51143,True
+A,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",16596.530289983362,16,20,17072.48355532388,15.790951600065455,3687,False
+A,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",16567.25422671312,14,19,17037.970420080193,54.44811429991387,38471,True
+A,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",16731.972208249314,3,8,17205.421343178605,14.23188029997982,16071,False
+A,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",16518.903623587597,9,14,16946.584019162223,52.38393510016613,49543,True
+A,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",16424.646335169822,5,10,16888.068808172415,1.736984500195831,24838,False
+A,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",16353.815670791757,7,12,16845.91305218343,3.629493899876252,98889,True
+A,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",16788.03418666238,7,12,17246.456046345,0.929388599935919,644,True
+A,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",17014.34193093996,11,16,17479.372913783893,1.235672599868849,644,False
+A,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",16312.141494113339,17,20,16821.998663077335,17.226940299849957,12135,True
+A,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",16732.144779718612,4,9,17288.461113929545,14.475595999974757,42055,False
+A,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.4144499780804984,8,13,1.4642987588459249,5.571731699863449,4839,False
+A,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.3941524722231613,2,7,1.4446169904027204,14.808967199875042,51143,True
+A,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.403154753703345,16,20,1.4530301562432886,15.611898000119254,3687,False
+A,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.3805278128730472,3,8,1.4310935697421943,22.992688400205225,38471,True
+A,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.3750446295283913,17,20,1.4239647244823452,34.70309889991768,16071,False
+A,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.3083054669613892,20,20,1.3524198277301938,73.49979080003686,49543,True
+A,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.162347294876307,13,18,1.2078826539765803,2.998903299914673,24838,True
+A,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.2202044113801878,19,20,1.264790691200397,5.909204800147563,98889,False
+A,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",1.3311426954699275,16,20,1.3837099062692664,1.4369802000001073,644,True
+A,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",1.4021469304392093,19,20,1.4584449310097598,1.439802800072357,644,False
+A,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.3273240264863888,16,20,1.3810912545040235,16.924363899976015,12135,True
+A,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.3587789129640238,5,10,1.4109809933520296,15.694718000013381,42055,False
+A,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",12655.637452607703,1,6,12446.1228750593,2.7656096999999136,4839,True
+A,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",12690.188802432283,5,10,12497.789450367025,21.58136590011418,51143,False
+A,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",12620.435566557677,5,10,12422.339664781415,9.609278699848801,3687,False
+A,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",12612.61336245295,1,6,12424.110466699829,19.482819199794903,38471,True
+A,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",12495.561897042218,7,12,12333.278742239272,21.85498580010608,16071,False
+A,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",12419.826523051874,7,12,12237.573866989445,47.07198609993793,49543,True
+A,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",12436.958811421095,8,13,12277.656849903464,2.2574903999920934,24838,False
+A,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",12425.382129580303,9,14,12269.240619737413,4.340230999980122,98889,True
+A,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",12709.254248379735,4,9,12440.31665902774,0.7394847001414746,644,False
+A,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",12653.298056314263,11,16,12397.506451487028,1.3261172999627888,644,True
+A,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",12419.060002701803,10,15,12170.578655732023,13.990058799972758,12135,True
+A,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",12471.98046164245,16,20,12209.239884872944,32.88273790013045,42055,False
+A21,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.7925331870796635,8,13,1.7925331870796635,3.141303400043398,5301,False
+A21,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.7453086721701203,2,7,1.7453086721701203,8.451296700164676,52053,True
+A21,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.7420290698075513,2,7,1.7420290698075513,3.291080000111833,4149,True
+A21,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.7606224271649171,2,7,1.7606224271649171,10.978928100084886,39381,False
+A21,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.7771112081370637,8,13,1.7771112081370637,12.070840700063854,16533,False
+A21,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.2229154826562383,20,20,1.2229154826562383,39.969629500061274,50229,True
+A21,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.1293999711527414,10,15,1.1293999711527414,1.4166150998789817,26658,False
+A21,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.0756837664564005,20,20,1.0756837664564005,3.240627799881622,104307,True
+A21,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",1.4165013002539286,19,20,1.4165013002539286,0.8565273000858724,1932,True
+A21,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",1.6813476050735536,20,20,1.6813476050735536,0.8738502999767661,1932,False
+A21,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.3691118831169848,19,20,1.3691118831169848,9.43685569986701,18421,False
+A21,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.3270271910539133,20,20,1.3270271910539133,17.014999800128862,48789,True
+A21,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",19855.23956533237,12,17,19693.68874379021,7.931026899954304,5301,False
+A21,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",19710.347130406026,8,13,19578.281488938344,28.00861979997717,52053,True
+A21,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",19851.581975306417,6,11,19650.640432690714,9.372288399841636,4149,False
+A21,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",19748.50113677052,12,17,19561.708903487044,50.87038840004243,39381,True
+A21,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",19622.202852898172,6,11,19630.933430494406,19.660122600151226,16533,True
+A21,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",19753.605750924537,5,10,19784.35600586925,39.09162209997885,50229,False
+A21,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",19167.06704190527,5,10,19285.427322607895,1.791357500012964,26658,True
+A21,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",19187.114817339858,5,10,19239.95707021388,3.0414025001227856,104307,False
+A21,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",20104.21271507473,6,11,20003.415635025347,0.9352647000923753,1932,False
+A21,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",20086.837240406458,18,20,19995.488667039906,1.6793889999389648,1932,True
+A21,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",19314.184537335263,19,20,19283.249083515817,17.323493300005794,18421,True
+A21,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",19548.430441697055,20,20,19517.733179765695,31.696332999970764,48789,False
+A21,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.1873353659496466,9,14,2.1821416921209487,6.077413099817932,5301,False
+A21,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1598856640120285,16,20,2.155085641399294,41.21403399994597,52053,True
+A21,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.171311475361461,9,14,2.1654238664916137,11.033907999983057,4149,False
+A21,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1665782633510196,17,20,2.1610904653643055,57.132674399996176,39381,True
+A21,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",2.0791491124519905,20,20,2.077847352282458,35.70109979994595,16533,False
+A21,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.992227579432642,20,20,1.9897344596563633,75.08767629996873,50229,True
+A21,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.8688270469497887,14,19,1.8688078635067855,3.380241199862212,26658,False
+A21,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.8059278988931868,18,20,1.8054258786996165,6.31298159994185,104307,True
+A21,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.218147307218528,19,20,2.228546943439833,1.6342174001038074,1932,True
+A21,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.2558160105248994,18,20,2.2635099771227005,1.6470582000911236,1932,False
+A21,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.1337704068413106,10,15,2.1270591508021712,13.27540579997003,18421,False
+A21,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.1112278379000258,19,20,2.1043612745354148,32.30346770002507,48789,True
+A21,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",15877.881687776493,2,7,16367.95524814577,3.2277861998882145,5301,False
+A21,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",15866.175315084693,1,6,16357.752186339181,13.048347600037232,52053,True
+A21,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",15799.714699422257,7,12,16256.134417807412,9.755743599962443,4149,True
+A21,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",15817.93180606472,6,11,16290.964261753143,32.34658810007386,39381,False
+A21,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",14807.854119618827,13,18,15126.24332541398,31.445902300067246,16533,False
+A21,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",14729.347768688196,19,20,15113.972654146593,75.20441679982468,50229,True
+A21,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",14720.834845060363,20,20,15184.583480800831,3.5207430000882596,26658,False
+A21,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",14656.848530109699,16,20,15188.512665204009,6.092238799901679,104307,True
+A21,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",15975.461165266379,9,14,16375.149018645516,1.197993200039491,1932,False
+A21,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",15944.5717993002,11,16,16384.25210096782,1.370497099822387,1932,True
+A21,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",15237.925804048413,20,20,15754.606574502,17.422295300057158,18421,False
+A21,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",15212.710079309672,20,20,15678.906924447181,31.727449599886313,48789,True
+B,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.5640443056728994,4,9,1.5640443056728994,3.5430258999112993,5301,False
+B,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.4667023794420038,3,8,1.4667023794420038,14.849235199857503,52053,True
+B,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.452813612888372,3,8,1.452813612888372,5.602435499895364,4149,True
+B,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.461067090364215,3,8,1.461067090364215,20.4318032998126,39381,False
+B,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.4374554348211745,3,8,1.4374554348211745,12.62509540002793,16533,False
+B,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.0237745098905047,20,20,1.0237745098905047,66.40965819987468,50229,True
+B,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.0870627177797434,3,8,1.0870627177797434,1.2473735001403838,26658,True
+B,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.1151335688053583,5,10,1.1151335688053583,2.728698099963367,104307,False
+B,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",1.037808797645322,20,20,1.037808797645322,1.4557366999797523,1932,True
+B,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",1.4234560543902448,19,20,1.4234560543902448,1.4273491001222283,1932,False
+B,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.1164067376074147,12,17,1.1164067376074147,13.228661299915984,18421,False
+B,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.0005903101983198,12,17,1.0005903101983198,24.29502290021628,48789,True
+B,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",10101.108863451307,6,11,10235.409597317313,4.783169100061059,5301,False
+B,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",10039.215489350134,1,6,10166.5409190532,12.616319200024009,52053,True
+B,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",10042.397783884659,2,7,10177.204103968425,5.542255299864337,4149,True
+B,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",10046.864000351441,3,8,10180.101248557416,23.174946800107136,39381,False
+B,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",10048.941552577775,1,6,10190.217887342536,10.602905000094324,16533,True
+B,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",10193.818342197625,4,9,10335.113139478404,33.518736500060186,50229,False
+B,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",9928.229525175764,6,11,10073.943685127551,1.9078968001995236,26658,True
+B,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",9985.073098651135,6,11,10122.502026650165,3.3128905999474227,104307,False
+B,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",10174.023989056393,4,9,10329.370661614867,0.7600374999456108,1932,True
+B,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",10283.448944838201,12,17,10434.188507642513,1.4264454001095146,1932,False
+B,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",9738.553881683614,11,16,9866.066824001799,13.814165099989623,18421,False
+B,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",9673.782571750999,11,16,9811.90762931684,25.25859269988723,48789,True
+B,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.1319757355414968,9,14,2.1319757355414968,5.863496399950236,5301,False
+B,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1043153750333548,3,8,2.1043153750333548,16.176513000158593,52053,True
+B,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.0699788869820943,3,8,2.0699788869820943,6.150909899966791,4149,True
+B,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.107298926031799,9,14,2.107298926031799,38.9331266998779,39381,False
+B,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",2.1869179522594906,9,14,2.1869179522594906,23.758914300007746,16533,False
+B,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.8306071172241427,20,20,1.8306071172241427,71.67089869990014,50229,True
+B,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.6713445071440145,7,12,1.6713445071440145,2.007990000071004,26658,False
+B,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.5537555261901297,19,20,1.5537555261901297,6.260919400025159,104307,True
+B,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.094749991336809,19,20,2.094749991336809,1.6103938999585807,1932,True
+B,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.24029017657859,17,20,2.24029017657859,1.6212609000504017,1932,False
+B,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.0353150207791804,4,9,2.0353150207791804,7.8354839000385255,18421,True
+B,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.0697321692209045,4,9,2.0697321692209045,14.40143180009909,48789,False
+B,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",9747.251903199822,3,8,9933.611027739258,3.560067400103435,5301,True
+B,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",9758.76714685595,3,8,9942.535610410674,16.923371700104326,52053,False
+B,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",9768.863622374025,1,6,9959.747782646682,4.92657190002501,4149,False
+B,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",9691.317758050005,3,8,9881.182604676731,23.414608899969608,39381,True
+B,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",9750.500756084637,1,6,9950.443019834882,10.641711700009182,16533,True
+B,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",9817.289263171895,9,14,10000.739344206242,52.276614299975336,50229,False
+B,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",9478.324627064589,4,9,9658.908241917212,1.586394000099972,26658,True
+B,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",9560.234829266075,4,9,9747.622198761317,2.7412447000388056,104307,False
+B,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",9869.605932364218,4,9,10055.6357296539,0.7730843999888748,1932,True
+B,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",10006.279976764683,9,14,10190.025082384422,1.1806175999809057,1932,False
+B,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",9356.850986578535,17,20,9567.189957264736,17.39741689991206,18421,True
+B,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",9508.153403750275,4,9,9705.850013339528,14.689318599877879,48789,False
+C,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.0767523181451604,20,20,2.0767523181451604,11.01443440001458,5301,True
+C,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1125119762882862,1,6,2.1125119762882862,12.358469699975103,52053,False
+C,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.7184754316983104,19,20,1.7184754316983104,15.781846000114456,4149,True
+C,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1099065126707632,1,6,2.1099065126707632,16.922900799894705,39381,False
+C,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.5311467858141612,19,20,1.5311467858141612,35.33209590008482,16533,False
+C,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.467099166848856,20,20,1.467099166848856,73.971343500074,50229,True
+C,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.5764896151888763,11,16,1.5764896151888763,2.938708100002259,26658,False
+C,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.523563256908493,20,20,1.523563256908493,6.137920199893415,104307,True
+C,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.9197785240504515,20,20,2.9197785240504515,1.7677343001123518,1932,True
+C,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",3.538808054381293,20,20,3.538808054381293,1.6245536000933498,1932,False
+C,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.7934277964251677,14,19,1.7934277964251677,17.0736612000037,18421,False
+C,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.5621165858879642,20,20,1.5621165858879642,31.941343300044537,48789,True
+C,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",18086.242017534416,19,20,18767.32762665912,8.816201000008732,5301,True
+C,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",18175.429600322026,16,20,18861.78933306828,42.30096849985421,52053,False
+C,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",18715.728674444945,5,10,19326.083404350225,8.08921859995462,4149,False
+C,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",18577.32401472659,20,20,19199.435385824934,58.016927800141275,39381,True
+C,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",17573.058185093683,15,20,18153.53320724878,34.770978700136766,16533,True
+C,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",17599.193592021584,18,20,18301.26742826814,74.78726219991222,50229,False
+C,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",17442.58739907251,17,20,18158.51368107672,3.5911946000996977,26658,True
+C,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",17545.21028555036,17,20,18312.25719350503,6.04342529992573,104307,False
+C,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",18900.326926483027,8,13,19479.127215952063,1.1137845998164266,1932,True
+C,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",18931.476440047958,11,16,19429.850194459454,1.3584737998899072,1932,False
+C,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",18362.47037727347,18,20,19049.850426012446,17.548758399905637,18421,True
+C,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",18405.794239085015,20,20,19179.917364770943,32.12317330017686,48789,False
+C,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.2408486880558773,14,19,2.2318638752652777,8.201906700152904,5301,False
+C,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.228070770695409,11,16,2.2196582141009813,32.76339259999804,52053,True
+C,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.2658571641746175,19,20,2.2626541777013025,15.288568400079384,4149,False
+C,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.2560214361654647,19,20,2.2463857301874524,56.684515699977055,39381,True
+C,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",2.0965075261659964,20,20,2.081468916885878,34.44773140014149,16533,True
+C,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",2.1002062329016584,18,20,2.093909569033843,74.02778870007023,50229,False
+C,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",2.0276424773784956,13,18,2.031006446645154,3.0737721000332385,26658,False
+C,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",2.010820574071973,16,20,2.000966991710732,6.037374000065029,104307,True
+C,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.561389541628989,16,20,2.5334393152023575,1.576258100103587,1932,True
+C,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.5674260909603754,20,20,2.5328266460635365,1.5791954998858273,1932,False
+C,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.2479060730360807,10,15,2.2398969274296867,12.929508799919859,18421,False
+C,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.2319864283018753,16,20,2.226504597958427,31.52063410007395,48789,True
+C,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",14255.960116449807,2,7,14005.558062151842,3.236164700007066,5301,True
+C,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",14256.969905563974,1,6,14006.084814958182,13.4012111001648,52053,False
+C,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",14210.451175807591,10,15,13954.322135566435,12.166599899996072,4149,True
+C,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",14220.285875544145,5,10,13973.320447346141,29.88329469994642,39381,False
+C,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",13164.82267891958,20,20,13021.52268737633,35.228356500156224,16533,False
+C,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",13121.333152243707,19,20,12904.067020726898,74.8005480999127,50229,True
+C,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",13056.884332404665,17,20,12863.959763441688,3.521889500087127,26658,False
+C,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",12981.674027724084,17,20,12767.601662605364,6.092794300056994,104307,True
+C,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",14240.630491454403,3,8,13952.729048425968,0.7282225000672042,1932,False
+C,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",14190.559286776024,9,14,13923.611926512427,1.2184524999465793,1932,True
+C,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",13655.394650045917,19,20,13389.331721397657,17.651810799958184,18421,False
+C,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",13632.258927064395,19,20,13381.189705961426,31.969760299893096,48789,True
+D_original,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.611706790363428,18,20,1.611706790363428,8.69826880004257,5301,False
+D_original,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.6051431256549364,2,7,1.6051431256549364,16.340678200125694,52053,True
+D_original,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.5980788553954508,1,6,1.5980788553954508,5.0514358000364155,4149,True
+D_original,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.6023934852598398,1,6,1.6023934852598398,17.30070809996687,39381,False
+D_original,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.102090748467791,20,20,1.102090748467791,35.427398999920115,16533,False
+D_original,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.1011338737161482,19,20,1.1011338737161482,74.39350220002234,50229,True
+D_original,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.1716420358776465,11,16,1.1716420358776465,2.8519619998987764,26658,False
+D_original,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.1452231145770102,15,20,1.1452231145770102,6.187763599911705,104307,True
+D_original,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",1.3070867563941126,20,20,1.3070867563941126,1.630701000103727,1932,True
+D_original,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",1.5728818524478072,20,20,1.5728818524478072,1.6316268001683056,1932,False
+D_original,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.2670887864504572,13,18,1.2670887864504572,15.76157969981432,18421,False
+D_original,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.2092471039660435,18,20,1.2092471039660435,32.06595049984753,48789,True
+D_original,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",23930.303543139446,11,16,24469.070530888413,7.116813200060278,5301,True
+D_original,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",24122.710707952236,10,15,24639.661209701862,31.56921310001053,52053,False
+D_original,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",23965.050162663785,3,8,24508.737350010535,6.811495500151068,4149,False
+D_original,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",23719.199708170818,17,20,24259.232822359638,58.65677689993754,39381,True
+D_original,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",22704.491896960793,16,20,23118.02116973,35.1496790999081,16533,True
+D_original,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",22874.01680411982,20,20,23155.210926266296,74.78554440010339,50229,False
+D_original,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",22902.95975348567,20,20,23063.483939658563,3.4737817998975515,26658,False
+D_original,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",22729.907803878807,18,20,22998.727818489086,6.097294299863279,104307,True
+D_original,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",24086.206338089753,8,13,24662.376124722756,1.1290349999908358,1932,True
+D_original,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",24141.609085742817,10,15,24736.492973553577,1.2927341999020427,1932,False
+D_original,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",23575.63174186187,20,20,24032.55034219732,17.44901270000264,18421,True
+D_original,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",23644.432542666604,18,20,24066.220798527793,31.960049399873242,48789,False
+D_original,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.1683355757693437,20,20,2.2132283159783994,8.641236499883235,5301,False
+D_original,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1483086467304005,20,20,2.1919552559734488,41.52478399989195,52053,True
+D_original,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.1996526608811435,20,20,2.252957508453403,15.859530499903485,4149,True
+D_original,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.2175932566358125,3,8,2.272106569317264,23.187666999874637,39381,False
+D_original,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",2.031831103271228,20,20,2.080104052029268,34.65605609980412,16533,False
+D_original,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.9693734416925264,20,20,2.0102244129991793,74.06148370006122,50229,True
+D_original,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.8547960700761468,16,20,1.889963368180944,3.4421214999165386,26658,False
+D_original,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.7923356463062856,20,20,1.829622752910914,6.090964500093833,104307,True
+D_original,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.290809006412868,19,20,2.3367585053094455,1.5923427999950945,1932,True
+D_original,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.298755280638167,20,20,2.341417022048985,1.640035100048408,1932,False
+D_original,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.1203215641223916,16,20,2.183183799001243,17.142883099848405,18421,False
+D_original,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.115180728507169,20,20,2.1669492107179824,31.544448300031945,48789,True
+D_original,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",19106.69943755106,4,9,18924.967584876416,4.150604899972677,5301,True
+D_original,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",19147.498795524152,4,9,18967.4740484798,19.710721200099215,52053,False
+D_original,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",18922.266366008043,5,10,18727.09873583729,8.563089800067246,4149,True
+D_original,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",18943.331167795142,5,10,18743.642593974513,30.664885800099,39381,False
+D_original,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",17828.57661742687,18,20,17880.424017735942,35.380426899995655,16533,False
+D_original,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",17757.620707501046,17,20,17731.28078264222,76.01191879995167,50229,True
+D_original,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",18093.11516864444,7,12,17951.73009597859,2.188214900204912,26658,False
+D_original,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",17709.875367176042,17,20,17706.120749968042,6.130857300013304,104307,True
+D_original,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",19240.68617145954,4,9,19050.306566586918,0.82872060011141,1932,False
+D_original,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",19075.463784653588,12,17,18893.396279474433,1.5602183998562396,1932,True
+D_original,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",18443.73447588787,19,20,18313.418273446936,17.605570999905467,18421,True
+D_original,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",18448.687909666995,19,20,18334.37363418127,32.39968359982595,48789,False
+D,fold_1,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.6867463384137455,16,20,1.6867463384137455,6.990718400105834,5301,False
+D,fold_1,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.6796752580944991,2,7,1.6796752580944991,11.776881800033152,52053,True
+D,fold_1,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.611801853073583,19,20,1.611801853073583,12.721772399963811,4149,False
+D,fold_1,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.1498523612417528,20,20,1.1498523612417528,45.94726080005057,39381,True
+D,fold_1,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.2881896004773064,20,20,1.2881896004773064,27.847939900122583,16533,False
+D,fold_1,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.130043641285841,20,20,1.130043641285841,59.559825599892065,50229,True
+D,fold_1,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.1058025212106835,20,20,1.1058025212106835,2.801071400055662,26658,False
+D,fold_1,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.0632323808149255,20,20,1.0632323808149255,4.870022199815139,104307,True
+D,fold_1,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",1.1585014259733462,19,20,1.1585014259733462,1.2792712999507785,1932,True
+D,fold_1,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",1.162818242063081,20,20,1.162818242063081,1.2854768999386579,1932,False
+D,fold_1,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.2643371710772715,20,20,1.2643371710772715,13.908100500004366,18421,False
+D,fold_1,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.1461563950177107,20,20,1.1461563950177107,25.437020200071856,48789,True
+D,fold_1,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",20735.34351170007,2,7,21290.766304117784,3.071755399927497,5301,True
+D,fold_1,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",20764.74236867279,2,7,21310.391515371255,14.70478680008091,52053,False
+D,fold_1,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",20545.214247048036,2,7,21157.55568658051,5.663602700224146,4149,True
+D,fold_1,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",20570.608893434986,2,7,21168.758886056323,20.47383960010484,39381,False
+D,fold_1,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",19104.19075425608,13,18,19928.25375823253,31.319789099972695,16533,False
+D,fold_1,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",19098.339629053506,12,17,19808.63903839949,62.97211189987138,50229,True
+D,fold_1,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",19242.772934429137,7,12,19995.52850727744,2.0989309002179652,26658,False
+D,fold_1,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",19168.23599561027,12,17,19903.551695388254,5.1158594998996705,104307,True
+D,fold_1,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",20907.43882245978,5,10,21447.208161202452,0.8417641001287848,1932,False
+D,fold_1,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",20844.10761460437,15,20,21393.374787489254,1.6658099999185652,1932,True
+D,fold_1,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",19748.45880643836,20,20,20183.174962869813,17.27341579995118,18421,False
+D,fold_1,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",19684.032392471294,18,20,20284.97998038136,31.616098700091243,48789,True
+D,fold_1,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.1346119922878146,17,20,2.1346119922878146,8.500890899915248,5301,False
+D,fold_1,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.114644659289858,19,20,2.114644659289858,40.961434700060636,52053,True
+D,fold_1,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.1825392975615845,20,20,2.1825392975615845,15.432196700014174,4149,False
+D,fold_1,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.149456964848282,19,20,2.149456964848282,56.502850899938494,39381,True
+D,fold_1,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.965757293241575,19,20,1.965757293241575,34.51871920004487,16533,False
+D,fold_1,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.9397044498311822,19,20,1.9397044498311822,73.59417270007543,50229,True
+D,fold_1,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.7155812573227982,19,20,1.7155812573227982,3.46809530002065,26658,True
+D,fold_1,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.7158042663925315,11,16,1.7158042663925315,4.974168000044301,104307,False
+D,fold_1,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.1185848269317957,19,20,2.1185848269317957,1.6319293999113142,1932,True
+D,fold_1,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.146545482466554,19,20,2.146545482466554,1.6338251000270247,1932,False
+D,fold_1,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.0987321393998655,10,15,2.0987321393998655,13.128029000014067,18421,True
+D,fold_1,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.138026495306832,7,12,2.138026495306832,19.309097399935126,48789,False
+D,fold_1,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",16537.887720237224,1,6,16129.684119718588,2.7057626999448985,5301,False
+D,fold_1,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",15610.822379652602,16,20,15036.658095668214,41.562626800034195,52053,True
+D,fold_1,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",16376.848193849877,1,6,15941.132347508195,4.949900900013745,4149,True
+D,fold_1,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",16414.296591540646,3,8,15979.496937424685,23.4543038001284,39381,False
+D,fold_1,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",14899.473379565714,18,20,14229.597841944167,34.93252900009975,16533,False
+D,fold_1,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",14849.335479599793,18,20,14197.933665570383,75.1269741000142,50229,True
+D,fold_1,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",14705.332736050994,18,20,14086.743443730693,3.4709912000689656,26658,True
+D,fold_1,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",14707.889310168222,17,20,14050.230460474197,6.031770000001416,104307,False
+D,fold_1,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",16553.7101680156,2,7,15931.597763255384,0.6036120001226664,1932,False
+D,fold_1,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",16468.889837057315,6,11,15989.521639425104,0.9357060000766069,1932,True
+D,fold_1,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",15334.274993586741,20,20,14862.149936823318,17.284886099863797,18421,True
+D,fold_1,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",15535.750853103898,17,20,15097.377845608413,31.685198799939826,48789,False
+D,fold_2,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.5191185630959765,20,20,1.5191185630959765,9.19437859999016,5301,False
+D,fold_2,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.138360251725632,20,20,1.138360251725632,40.83707939996384,52053,True
+D,fold_2,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.224915410790885,20,20,1.224915410790885,14.991445400053635,4149,False
+D,fold_2,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.07091385153722,20,20,1.07091385153722,55.039460900006816,39381,True
+D,fold_2,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.155946943736555,20,20,1.155946943736555,34.080217599868774,16533,False
+D,fold_2,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.0807260088316193,17,20,1.0807260088316193,72.54393939999864,50229,True
+D,fold_2,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.205065146729258,6,11,1.205065146729258,1.8438920001499355,26658,False
+D,fold_2,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.1684229588611166,6,11,1.1684229588611166,3.2466466000769287,104307,True
+D,fold_2,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.7014540913920855,20,20,2.7014540913920855,1.59776800009422,1932,True
+D,fold_2,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.841538297903531,18,20,2.841538297903531,1.5540362000465393,1932,False
+D,fold_2,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.2897393430669137,20,20,1.2897393430669137,16.830627900082618,18421,False
+D,fold_2,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.1398245890323044,19,20,1.1398245890323044,30.859307799953967,48789,True
+D,fold_2,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",21018.636417865993,20,20,20995.640716288584,8.689957000082359,5301,True
+D,fold_2,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",21098.94192620532,18,20,20990.808081744228,41.751306700054556,52053,False
+D,fold_2,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",21962.00451010346,19,20,21983.164699374935,15.964740799972787,4149,False
+D,fold_2,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",21928.666896297877,20,20,21922.168805987265,57.831622700206935,39381,True
+D,fold_2,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",20484.02987358729,19,20,20767.04487678386,34.90663579991087,16533,True
+D,fold_2,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",20767.9358789101,7,12,20664.76756005021,44.60187160014175,50229,False
+D,fold_2,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",20321.503065017037,17,20,20762.972187842788,3.5710227999370545,26658,True
+D,fold_2,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",20431.69397571025,15,20,20811.197512384,6.03991309995763,104307,False
+D,fold_2,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",22381.62637836034,12,17,22352.84034635391,1.4204727001488209,1932,True
+D,fold_2,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",22384.851754357882,12,17,22375.4341358868,1.4314254000782967,1932,False
+D,fold_2,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",22040.684656559468,10,15,21853.008852881172,12.940461299847811,18421,True
+D,fold_2,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",22172.718047348753,9,14,22110.705440454643,22.157055199844763,48789,False
+D,fold_2,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.0180918723602566,14,19,2.0180918723602566,8.079372699838132,5301,False
+D,fold_2,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.0063547776091606,11,16,2.0063547776091606,32.915069999871776,52053,True
+D,fold_2,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.0300308451892417,19,20,2.0300308451892417,15.496164799900725,4149,False
+D,fold_2,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.0247317526874817,19,20,2.0247317526874817,56.355078499997035,39381,True
+D,fold_2,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.8744152689724984,20,20,1.8744152689724984,34.46187760005705,16533,False
+D,fold_2,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.8674821765196767,18,20,1.8674821765196767,73.12037099990994,50229,True
+D,fold_2,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.7958820583709347,12,17,1.7958820583709347,2.8960262001492083,26658,True
+D,fold_2,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.8055481455383593,16,20,1.8055481455383593,6.069610300008208,104307,False
+D,fold_2,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.516754248095355,16,20,2.516754248095355,1.5639291999395937,1932,True
+D,fold_2,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.546842902313569,20,20,2.546842902313569,1.5744100001174957,1932,False
+D,fold_2,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.0215343481723917,10,15,2.0215343481723917,12.72115459991619,18421,False
+D,fold_2,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.996637692493235,20,20,1.996637692493235,31.08840429992415,48789,True
+D,fold_2,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",16554.97743857046,2,7,17060.43287972048,3.1874681999906898,5301,True
+D,fold_2,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",16585.838039975963,2,7,17094.318375337105,14.953787700040266,52053,False
+D,fold_2,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",16506.889984673475,7,12,17000.12716639698,9.681461400119588,4149,True
+D,fold_2,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",16511.046324095423,5,10,17006.041223487566,29.406148799927905,39381,False
+D,fold_2,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",15069.473120127146,20,20,15505.224218460184,34.9263221998699,16533,False
+D,fold_2,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",15026.319323542786,17,20,15435.456890060539,74.59305999986827,50229,True
+D,fold_2,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",14981.010360236907,14,19,15365.50217489404,3.3201035999227315,26658,False
+D,fold_2,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",14890.15239008468,20,20,15237.989024760927,6.047607799991965,104307,True
+D,fold_2,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",16586.361641508614,5,10,17027.56213965636,0.8644413999281824,1932,False
+D,fold_2,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",16502.967834527695,9,14,16989.38260048524,1.1956613999791443,1932,True
+D,fold_2,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",15766.72578717285,19,20,16235.702268656094,17.344707099953666,18421,True
+D,fold_2,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",15781.430607485287,20,20,16269.154975647973,31.768305500037968,48789,False
+D,fold_3,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.0767523181451604,20,20,2.0767523181451604,8.423511100001633,5301,True
+D,fold_3,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1125119762882862,1,6,2.1125119762882862,12.278882999904454,52053,False
+D,fold_3,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.7184754316983104,19,20,1.7184754316983104,16.05678310012445,4149,True
+D,fold_3,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1099065126707632,1,6,2.1099065126707632,17.391081399982795,39381,False
+D,fold_3,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.5311467858141612,19,20,1.5311467858141612,34.21867229999043,16533,False
+D,fold_3,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.467099166848856,20,20,1.467099166848856,72.05435310001485,50229,True
+D,fold_3,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.5764896151888763,11,16,1.5764896151888763,2.6996349000837654,26658,False
+D,fold_3,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.523563256908493,20,20,1.523563256908493,5.946840400109068,104307,True
+D,fold_3,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.9197785240504515,20,20,2.9197785240504515,1.559802900068462,1932,True
+D,fold_3,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",3.538808054381293,20,20,3.538808054381293,1.5685155999381095,1932,False
+D,fold_3,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.7934277964251677,14,19,1.7934277964251677,16.102812999859452,18421,False
+D,fold_3,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.5621165858879642,20,20,1.5621165858879642,30.960787299787626,48789,True
+D,fold_3,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",15343.514461550529,19,20,15635.607677573456,8.648778500035405,5301,True
+D,fold_3,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",15357.325485329875,14,19,15669.913311392294,39.31770280003548,52053,False
+D,fold_3,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",15260.134486552312,16,20,15561.326533480307,15.866933799814433,4149,False
+D,fold_3,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",15258.765339379112,16,20,15558.974224459293,57.79683120013215,39381,True
+D,fold_3,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",14654.430247516375,19,20,14995.03550235539,35.00750649999827,16533,False
+D,fold_3,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",14599.7146834979,18,20,14959.960740863868,74.4575253999792,50229,True
+D,fold_3,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",14756.606684876286,11,16,15021.528668418323,2.78443989995867,26658,False
+D,fold_3,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",14729.066096869534,19,20,14996.322498900186,6.0251279999502,104307,True
+D,fold_3,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",15456.552863474493,6,11,15756.704887052707,0.9554926999844611,1932,True
+D,fold_3,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",15466.4470939494,16,20,15775.234136501647,1.6651825997978449,1932,False
+D,fold_3,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",14983.822072776624,16,20,15282.978287280417,17.280823800014332,18421,False
+D,fold_3,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",14977.816626126934,18,20,15243.945271139128,31.58404710004106,48789,True
+D,fold_3,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.475037610061747,17,20,2.475037610061747,8.471455000108108,5301,True
+D,fold_3,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.475061196177662,13,18,2.475061196177662,36.44592779991217,52053,False
+D,fold_3,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.5345267959426754,14,19,2.5345267959426754,14.82054780004546,4149,True
+D,fold_3,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.5543099728804526,3,8,2.5543099728804526,22.73752580001019,39381,False
+D,fold_3,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",2.4122695017132862,20,20,2.4122695017132862,34.365211699856445,16533,False
+D,fold_3,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",2.3802820365430306,20,20,2.3802820365430306,73.41429770016111,50229,True
+D,fold_3,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",2.208266790154466,20,20,2.208266790154466,3.409589899936691,26658,True
+D,fold_3,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",2.209004134049948,17,20,2.209004134049948,6.041444200091064,104307,False
+D,fold_3,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.5795158965872482,18,20,2.5795158965872482,1.5693389000371099,1932,False
+D,fold_3,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.5599600060865364,20,20,2.5599600060865364,1.619090500054881,1932,True
+D,fold_3,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.5008942780840617,11,16,2.5008942780840617,13.570576200028881,18421,False
+D,fold_3,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.4726511191742637,20,20,2.4726511191742637,31.171374599914998,48789,True
+D,fold_3,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",12073.273043962557,2,7,11798.86889322497,3.112665700027719,5301,False
+D,fold_3,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",12060.07689004475,5,10,11801.176842570521,21.07154869986698,52053,True
+D,fold_3,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",12067.617768717377,2,7,11796.167755488827,5.687063799938187,4149,False
+D,fold_3,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",12061.381958370672,3,8,11778.90332227484,23.536352700088173,39381,True
+D,fold_3,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",11230.5224222382,19,20,11104.546499060787,35.50599840003997,16533,False
+D,fold_3,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",11216.248238691434,19,20,11054.301285976795,77.2330885999836,50229,True
+D,fold_3,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",11185.436430945727,18,20,10991.790873338083,3.5777505000587553,26658,False
+D,fold_3,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",11031.990952210974,20,20,10868.367183207665,6.038195699919015,104307,True
+D,fold_3,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",11972.902682687125,7,12,11778.874204823442,1.0290574000682682,1932,True
+D,fold_3,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",11979.7080372122,14,19,11793.486732972295,1.6051097000017762,1932,False
+D,fold_3,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",11641.65353844681,16,20,11404.875827115211,17.315336500061676,18421,False
+D,fold_3,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",11583.34169684486,16,20,11335.057641565927,31.762107900111005,48789,True
+E_original,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",0.47746506352786255,9,14,0.47746506352786255,5.1223220999818295,5301,False
+E_original,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",0.4603668202202451,9,14,0.4603668202202451,24.375237400177866,52053,True
+E_original,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",0.4632751042173737,2,7,0.4632751042173737,4.703259999863803,4149,False
+E_original,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",0.44692151311346257,9,14,0.44692151311346257,34.128936499822885,39381,True
+E_original,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",0.608271323622839,9,14,0.608271323622839,20.80759539990686,16533,True
+E_original,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",0.6179071189559485,9,14,0.6179071189559485,43.500695100054145,50229,False
+E_original,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",0.5198850635667717,3,8,0.5198850635667717,1.2015404000412673,26658,True
+E_original,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",0.554150977288652,4,9,0.554150977288652,2.290357799967751,104307,False
+E_original,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",0.7250894921063652,20,20,0.7250894921063652,1.3582923000212759,1932,True
+E_original,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",0.8860128447685239,20,20,0.8860128447685239,1.359536999836564,1932,False
+E_original,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",0.45695293854220465,10,15,0.45695293854220465,11.029041399946436,18421,True
+E_original,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",0.47677374054550486,7,12,0.47677374054550486,16.046476300107315,48789,False
+E_original,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",10674.79802035772,2,7,10525.312712688767,3.1362356999889016,5301,True
+E_original,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",10813.008339598457,2,7,10653.305337914433,14.748249900061637,52053,False
+E_original,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",10517.18150155076,2,7,10385.362543007355,5.731005999958143,4149,True
+E_original,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",10617.323815246775,2,7,10477.108094738915,20.64413130003959,39381,False
+E_original,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",10915.805614989027,1,6,10759.086299308468,10.636807899922132,16533,True
+E_original,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",11303.625496755829,3,8,11073.526200087348,29.980832200031728,50229,False
+E_original,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",13094.962594842551,3,8,12900.572742018412,1.456607900094241,26658,False
+E_original,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",11986.500542663975,3,8,11712.208970842763,2.4402908000629395,104307,True
+E_original,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",11614.695539932332,3,8,11609.523639440322,0.6861254000104964,1932,True
+E_original,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",11961.961088335864,2,7,12065.905825483414,0.6064277000259608,1932,False
+E_original,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",10924.423285127508,3,8,10752.978199186426,7.043561700033024,18421,True
+E_original,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",11265.964332739151,1,6,11307.650519765077,9.660593800013885,48789,False
+E_original,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.2910370607572905,11,16,1.2895543321140484,6.8838478999678046,5301,True
+E_original,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.3151401042013324,11,16,1.3149306580761726,32.89325850014575,52053,False
+E_original,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.2525823516330414,1,6,1.255359086041809,4.845426900079474,4149,True
+E_original,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.4798061673046872,1,6,1.4829623975928659,17.433494499884546,39381,False
+E_original,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.1903353059141328,20,20,1.1912071125539854,34.5206615999341,16533,False
+E_original,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.136465381619139,17,20,1.1387630160397135,73.52439239993691,50229,True
+E_original,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.2986830747449345,2,7,1.2991552821697565,1.1976354999933392,26658,False
+E_original,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.046027002332732,14,19,1.0439808743106445,5.728431599913165,104307,True
+E_original,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",1.5845638375262763,18,20,1.5784411589564833,1.5841020999941975,1932,True
+E_original,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",1.7677925381796407,3,8,1.7566309904819921,0.6353116000536829,1932,False
+E_original,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",0.993479638846793,20,20,0.9933641035995137,17.122245999984443,18421,True
+E_original,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.041747068273328,17,20,1.0439924563715497,31.367156899999827,48789,False
+E_original,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",8274.367652340012,2,7,8255.944662307273,3.1969680001493543,5301,True
+E_original,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",8346.40090285996,2,7,8332.519605959766,15.042754899943247,52053,False
+E_original,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",8166.98545103558,3,8,8139.421294169644,6.637791800079867,4149,True
+E_original,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",8250.267264996786,3,8,8226.593815608598,23.97685660002753,39381,False
+E_original,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",8322.725093333567,2,7,8300.613913840705,12.573861800134182,16533,True
+E_original,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",8769.91399378735,4,9,8744.677436345633,34.369282600004226,50229,False
+E_original,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",9907.339475589848,4,9,9809.20495335825,1.6026633000001311,26658,False
+E_original,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",9577.312754723118,4,9,9459.514545862685,2.7803177998866886,104307,True
+E_original,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",8533.567093447698,8,13,8515.005737972106,1.115142400143668,1932,True
+E_original,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",9227.62517363976,1,6,9273.09822142341,0.5440153998788446,1932,False
+E_original,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",9112.419475122078,2,7,9105.167037408408,6.2629148999694735,18421,True
+E_original,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",9122.204330086111,2,7,9078.279467046363,11.390254399972036,48789,False
+E,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.0767523181451604,20,20,2.0767523181451604,8.41758540016599,5301,True
+E,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1125119762882862,1,6,2.1125119762882862,12.252392899943516,52053,False
+E,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.7184754316983104,19,20,1.7184754316983104,15.33205460011959,4149,True
+E,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.1099065126707632,1,6,2.1099065126707632,16.947185500059277,39381,False
+E,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.5311467858141612,19,20,1.5311467858141612,33.98105850000866,16533,False
+E,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.467099166848856,20,20,1.467099166848856,71.45910450001247,50229,True
+E,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.5764896151888763,11,16,1.5764896151888763,2.68554660002701,26658,False
+E,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.523563256908493,20,20,1.523563256908493,5.972702499944717,104307,True
+E,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.9197785240504515,20,20,2.9197785240504515,1.5622316000517458,1932,True
+E,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",3.538808054381293,20,20,3.538808054381293,1.5729656000621617,1932,False
+E,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.7934277964251677,14,19,1.7934277964251677,16.03761519980617,18421,False
+E,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.5621165858879642,20,20,1.5621165858879642,30.961167099885643,48789,True
+E,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",18086.242017534416,19,20,18767.32762665912,9.512267699930817,5301,True
+E,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",18175.429600322026,16,20,18861.78933306828,41.93771709990688,52053,False
+E,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",18715.728674444945,5,10,19326.083404350225,8.209427900146693,4149,False
+E,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",18577.32401472659,20,20,19199.435385824934,58.42789989989251,39381,True
+E,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",17573.058185093683,15,20,18153.53320724878,36.512226399965584,16533,True
+E,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",17599.193592021584,18,20,18301.26742826814,76.81911609997042,50229,False
+E,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",17442.58739907251,17,20,18158.51368107672,3.538690499961376,26658,True
+E,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",17545.21028555036,17,20,18312.25719350503,6.125386599916965,104307,False
+E,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",18900.326926483027,8,13,19479.127215952063,1.1326990998350084,1932,True
+E,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",18931.476440047958,11,16,19429.850194459454,1.381004000082612,1932,False
+E,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",18362.47037727347,18,20,19049.850426012446,17.62861690018326,18421,True
+E,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",18405.794239085015,20,20,19179.917364770943,32.333922000136226,48789,False
+E,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.2408486880558773,14,19,2.2318638752652777,8.384051699889824,5301,False
+E,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.228070770695409,11,16,2.2196582141009813,33.87746599991806,52053,True
+E,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.2658571641746175,19,20,2.2626541777013025,16.53581939986907,4149,False
+E,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.2560214361654647,19,20,2.2463857301874524,59.43156059994362,39381,True
+E,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",2.0965075261659964,20,20,2.081468916885878,35.83038330008276,16533,True
+E,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",2.1002062329016584,18,20,2.093909569033843,77.0538477001246,50229,False
+E,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",2.0276424773784956,13,18,2.031006446645154,3.3641757001169026,26658,False
+E,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",2.010820574071973,16,20,2.000966991710732,6.595682600047439,104307,True
+E,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.561389541628989,16,20,2.5334393152023575,1.670824599917978,1932,True
+E,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.5674260909603754,20,20,2.5328266460635365,1.674820200074464,1932,False
+E,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.2479060730360807,10,15,2.2398969274296867,13.783315000124276,18421,False
+E,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.2319864283018753,16,20,2.226504597958427,32.798890999983996,48789,True
+E,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",14255.960116449807,2,7,14005.558062151842,3.3994946000166237,5301,True
+E,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",14256.969905563974,1,6,14006.084814958182,13.742879400029778,52053,False
+E,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",14210.451175807591,10,15,13954.322135566435,12.907399999909103,4149,True
+E,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",14220.285875544145,5,10,13973.320447346141,31.0999862998724,39381,False
+E,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",13164.82267891958,20,20,13021.52268737633,35.283729299902916,16533,False
+E,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",13121.333152243707,19,20,12904.067020726898,75.36202120012604,50229,True
+E,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",13056.884332404665,17,20,12863.959763441688,3.618668199982494,26658,False
+E,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",12981.674027724084,17,20,12767.601662605364,6.874874699860811,104307,True
+E,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",14240.630491454403,3,8,13952.729048425968,0.8023123999591917,1932,False
+E,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",14190.559286776024,9,14,13923.611926512427,1.3920968999154866,1932,True
+E,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",13655.394650045917,19,20,13389.331721397657,17.58811239991337,18421,False
+E,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",13632.258927064395,19,20,13381.189705961426,31.99046600004658,48789,True
+F,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.6739507434995653,20,20,1.6739507434995653,7.9140190000180155,5301,True
+F,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.7313211749447486,2,7,1.7313211749447486,13.451650299830362,52053,False
+F,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.5515315053523846,20,20,1.5515315053523846,14.54749140003696,4149,False
+F,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.198274781634189,19,20,1.198274781634189,53.02380079985596,39381,True
+F,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.1398319919241324,20,20,1.1398319919241324,31.94362589996308,16533,False
+F,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.114440738572336,19,20,1.114440738572336,67.6810655000154,50229,True
+F,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.1035938675937622,18,20,1.1035938675937622,3.1853943997994065,26658,False
+F,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.0837671339327672,18,20,1.0837671339327672,5.599757899995893,104307,True
+F,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",1.4226086305820649,18,20,1.4226086305820649,1.477127900114283,1932,True
+F,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",1.719987895119049,18,20,1.719987895119049,1.493260599905625,1932,False
+F,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.3217325999868637,17,20,1.3217325999868637,16.189599300036207,18421,False
+F,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.207316788264708,18,20,1.207316788264708,29.130796100012958,48789,True
+F,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",19692.083992446427,11,16,20049.586014944176,7.001121999928728,5301,False
+F,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",19519.584884233656,12,17,19903.142981631452,35.79228499997407,52053,True
+F,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",19317.86492580727,19,20,19790.680790540588,16.09426419995725,4149,True
+F,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",19606.386063755104,17,20,19970.734588620417,58.04100569989532,39381,False
+F,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",18829.02634963263,18,20,19000.238766862516,34.82371210004203,16533,False
+F,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",18770.464390299487,18,20,18918.16073078874,75.3108662001323,50229,True
+F,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",18942.22400405181,17,20,18989.222392185846,3.541331500047818,26658,False
+F,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",18858.280541664797,11,16,19022.94398656234,4.8701885000336915,104307,True
+F,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",20117.221186322826,6,11,20362.46015710507,0.954137499909848,1932,False
+F,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",20077.738940726238,11,16,20349.040589422737,1.4181206999346614,1932,True
+F,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",19642.54386849276,10,15,20085.349944993915,13.22721580020152,18421,False
+F,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",19420.959573219425,20,20,19804.012222407855,31.72635730006732,48789,True
+F,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.217992800503298,11,16,2.221566486177056,6.8705829998943955,5301,False
+F,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.193202825189998,5,10,2.19627317478177,20.902619400061667,52053,True
+F,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.189150846464854,5,10,2.1909908863453804,7.953136899974197,4149,True
+F,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.210525011093823,3,8,2.2138114749524593,23.09339169994928,39381,False
+F,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",2.0443236270549656,20,20,2.0436164260926937,34.632028199965134,16533,False
+F,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.9762519897897233,19,20,1.979269199486944,73.65788959991187,50229,True
+F,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.8878460041416105,8,13,1.8869982833481258,2.2254959999118,26658,False
+F,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.7967440880367536,20,20,1.8108793468470659,6.062193599995226,104307,True
+F,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.24713040233465,14,19,2.2394071736988335,1.519089800072834,1932,False
+F,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.245865798495364,20,20,2.241059844535938,1.5931922001764178,1932,True
+F,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.2062670595974656,4,9,2.2130580776986917,7.7475727999117225,18421,False
+F,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.1539069697681215,9,14,2.155513737428671,22.046100500039756,48789,True
+F,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",15757.444658772705,7,12,16320.241842286192,5.386465499876067,5301,False
+F,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",15372.4685038455,20,20,15927.147648936436,42.186983600026,52053,True
+F,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",15694.643576757211,7,12,16282.354065079016,9.876486300025135,4149,True
+F,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",15705.192361603495,5,10,16289.724713348736,29.95470849983394,39381,False
+F,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",14897.848075887992,17,20,15154.230562596704,35.15327999996953,16533,False
+F,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",14753.608038915549,17,20,15051.42343729627,74.52958970004693,50229,True
+F,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",14878.206486288514,20,20,15197.346548563406,3.5652488998603076,26658,False
+F,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",14735.651334519776,15,20,15089.433388394647,6.111067800084129,104307,True
+F,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",15819.939197566946,8,13,16476.036312635606,1.1451870000455528,1932,True
+F,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",15895.270769797276,6,11,16545.15283884402,0.9765789001248777,1932,False
+F,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",15231.359564144073,19,20,15775.970071776925,17.539681600173935,18421,True
+F,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",15300.533762096617,20,20,15792.935729451268,31.87119850004092,48789,False
+G,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.6663866200528754,20,20,1.6663866200528754,7.126095800194889,5301,False
+G,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.6633326488099196,19,20,1.6633326488099196,34.29721700004302,52053,True
+G,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.6229397175399702,20,20,1.6229397175399702,12.977685599820688,4149,True
+G,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.6284143568262799,19,20,1.6284143568262799,47.34434029995464,39381,False
+G,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.628200462538476,18,20,1.628200462538476,28.934876299928874,16533,False
+G,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.6057609790060021,19,20,1.6057609790060021,60.19549999991432,50229,True
+G,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.5985380781487,19,20,1.5985380781487,2.9123840001411736,26658,False
+G,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.5736568547441272,14,19,1.5736568547441272,4.950644799973816,104307,True
+G,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.1405445824378577,20,20,2.1405445824378577,1.3685169001109898,1932,True
+G,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.3446184076465304,20,20,2.3446184076465304,1.3706175000406802,1932,False
+G,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.5873804450371776,20,20,1.5873804450371776,14.80545620014891,18421,False
+G,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.5805614392925118,14,19,1.5805614392925118,25.75188049999997,48789,True
+G,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",20213.266364595085,8,13,20167.31438666442,5.687940899981186,5301,True
+G,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",20240.24902450477,5,10,20175.63770776341,20.837891899980605,52053,False
+G,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",19667.612463564437,20,20,19775.997688086863,16.100727600045502,4149,True
+G,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",19865.596146725165,20,20,19880.586134944093,58.086247800150886,39381,False
+G,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",19126.31481262759,17,20,19290.12403035281,34.78389269998297,16533,True
+G,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",19316.234918878476,8,13,19577.708818444866,48.512486199848354,50229,False
+G,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",19942.763562580487,3,8,20056.416706821106,1.4142482001334429,26658,True
+G,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",20034.94346360962,3,8,20294.38696333925,2.4204277000389993,104307,False
+G,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",20401.19011776545,11,16,20301.87965704469,1.333401800133288,1932,True
+G,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",20412.40158670199,12,17,20373.12998806821,1.4160626998636872,1932,False
+G,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",20086.01994096723,12,17,20159.57826375575,14.735061699990183,18421,True
+G,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",20274.951531153976,7,12,20325.18331465954,19.01881600008346,48789,False
+G,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",14008.507631465778,2,7,13653.77682064016,3.195979099953547,5301,True
+G,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",14022.556261964004,2,7,13677.028363075684,15.034021599916741,52053,False
+G,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",13971.50657736694,8,13,13611.88696357305,10.611651999875903,4149,True
+G,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",13984.85878509754,7,12,13613.300566316537,35.4451371000614,39381,False
+G,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",12705.895042663717,18,20,12328.801029746262,35.00880310009234,16533,False
+G,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",12642.728430095813,17,20,12223.39214457225,74.81177469994873,50229,True
+G,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",12625.448963107634,18,20,12310.83593319804,3.4811204001307487,26658,True
+G,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",12685.83131755689,17,20,12282.61423574962,6.055744499899447,104307,False
+G,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",13826.708765821897,16,20,13479.08163580069,1.673642999958247,1932,True
+G,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",13876.421003499427,11,16,13508.179724130207,1.3492650999687612,1932,False
+G,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",13291.404625332374,20,20,12973.379620226062,17.355772900162265,18421,True
+G,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",13298.83587871798,20,20,12895.526814850831,31.881095299962908,48789,False
+H,main,India,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.7293116309488294,20,20,1.7293116309488294,8.588972999947146,5557,False
+H,main,India,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.6718021094298061,19,20,1.6718021094298061,40.90530119999312,52565,True
+H,main,India,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",1.717861123609903,20,20,1.717861123609903,15.485697099938989,4341,False
+H,main,India,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",1.6733695633227914,11,16,1.6733695633227914,45.06923080002889,39765,True
+H,main,India,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",1.6738686335497832,20,20,1.6738686335497832,34.007744800066575,16789,False
+H,main,India,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",1.628810647220153,18,20,1.628810647220153,72.96748730004765,50613,True
+H,main,India,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.5232445032386794,10,15,1.5232445032386794,2.7563163000158966,42138,True
+H,main,India,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",1.548558001092978,20,20,1.548558001092978,6.501672700047493,150567,False
+H,main,India,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.701725513878157,20,20,2.701725513878157,1.6560368000064045,3822,True
+H,main,India,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.9766975997206155,20,20,2.9766975997206155,1.6721997000277042,3822,False
+H,main,India,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",1.6727040669004987,20,20,1.6727040669004987,31.33321089996025,27829,True
+H,main,India,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",1.7360083154885249,20,20,1.7360083154885249,57.77729479991831,58869,False
+H,main,Pakistan,downstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",17707.37641675094,19,20,18256.628901663044,8.918163699796423,5557,False
+H,main,Pakistan,downstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",17667.94296955842,19,20,18219.09591250105,42.217293799854815,52565,True
+H,main,Pakistan,downstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",17479.402162904367,18,20,17975.28519596054,16.20469949999824,4341,False
+H,main,Pakistan,downstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",17455.0621178971,18,20,17940.8634273061,58.27643129997887,39765,True
+H,main,Pakistan,downstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",17272.756952555104,18,20,17828.28877303929,35.011776000028476,16789,False
+H,main,Pakistan,downstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",17240.511243861965,18,20,17856.318856730693,75.79156609997153,50613,True
+H,main,Pakistan,downstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",17189.588132023382,18,20,17694.474403967582,3.7099081000778824,42138,False
+H,main,Pakistan,downstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",16994.961967755076,16,20,17539.80959345879,6.536542099900544,150567,True
+H,main,Pakistan,downstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",18313.585309387272,2,7,18925.090918980022,0.6645439998246729,3822,False
+H,main,Pakistan,downstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",18285.08497633538,15,20,18812.23473058739,1.8190745001193136,3822,True
+H,main,Pakistan,downstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",18235.997298850227,2,7,18896.52624108568,11.548503100173548,27829,False
+H,main,Pakistan,downstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",18044.537958876466,4,9,18694.534251967933,27.340629500104114,58869,True
+H,main,Pakistan,level_m,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.2178300458093676,19,20,2.2091674157281487,8.624479799997061,5557,False
+H,main,Pakistan,level_m,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.2055183914314953,10,15,2.1975165327542645,31.402670299867168,52565,True
+H,main,Pakistan,level_m,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",2.138914949889655,20,20,2.1321278232808254,15.88055479992181,4341,False
+H,main,Pakistan,level_m,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",2.0784947574063546,18,20,2.072221845983768,57.61279899999499,39765,True
+H,main,Pakistan,level_m,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",2.01535566605946,19,20,1.998865505138152,34.82309880014509,16789,True
+H,main,Pakistan,level_m,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",2.048051215388871,17,20,2.0396536695168592,73.46596399997361,50613,False
+H,main,Pakistan,level_m,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",1.997592181455585,17,20,1.9991028837148361,3.6627505000215024,42138,True
+H,main,Pakistan,level_m,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",2.006179692669803,8,13,2.006057578216024,4.201828300021589,150567,False
+H,main,Pakistan,level_m,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",2.4807703558810394,16,20,2.4529136229849064,1.6802668999880552,3822,False
+H,main,Pakistan,level_m,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",2.379820067608492,20,20,2.356459208505424,1.7046962000895292,3822,True
+H,main,Pakistan,level_m,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",2.357174455645305,6,11,2.361221359066663,17.4953256000299,27829,False
+H,main,Pakistan,level_m,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",2.2185034439181277,15,20,2.221353606987091,59.390543799847364,58869,True
+H,main,Pakistan,upstream_cusecs,LSTM,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",13524.519313296869,17,20,13363.56648533654,8.939187299925834,5557,False
+H,main,Pakistan,upstream_cusecs,LSTM,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",13217.969177418088,20,20,13032.201058109431,44.0821024000179,52565,True
+H,main,Pakistan,upstream_cusecs,GRU,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""width"": 32}",13406.399966192064,20,20,13243.039954292595,17.4699022998102,4341,False
+H,main,Pakistan,upstream_cusecs,GRU,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""width"": 64}",13196.416413595935,20,20,13054.076887805946,61.46982500003651,39765,True
+H,main,Pakistan,upstream_cusecs,TCN,0,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.001, ""width"": 32}",13070.148213114093,19,20,12919.831627915617,47.685006899992004,16789,False
+H,main,Pakistan,upstream_cusecs,TCN,1,"{""dropout"": 0.15, ""layers"": 4, ""lr"": 0.0005, ""width"": 48}",12987.539716703373,19,20,12846.602037479744,74.99900200008415,50613,True
+H,main,Pakistan,upstream_cusecs,NBEATS,0,"{""dropout"": 0.1, ""layers"": 2, ""lr"": 0.001, ""width"": 64}",12900.359338435428,7,12,12707.64039820534,2.294935300014913,42138,False
+H,main,Pakistan,upstream_cusecs,NBEATS,1,"{""dropout"": 0.1, ""layers"": 3, ""lr"": 0.0005, ""width"": 128}",12635.868259097222,14,19,12466.569864304294,6.323294000001624,150567,True
+H,main,Pakistan,upstream_cusecs,DLinear,0,"{""kernel"": 7, ""lr"": 0.003}",13781.578095562078,4,9,13525.66676799121,0.8591366999316961,3822,False
+H,main,Pakistan,upstream_cusecs,DLinear,1,"{""kernel"": 15, ""lr"": 0.001}",13711.109215692575,8,13,13502.260462310309,1.220802300143987,3822,True
+H,main,Pakistan,upstream_cusecs,PatchTST,0,"{""dropout"": 0.1, ""layers"": 1, ""lr"": 0.001, ""patch"": 6, ""stride"": 4, ""width"": 32}",13200.915402328823,7,12,12982.583832080265,19.81683689984493,27829,True
+H,main,Pakistan,upstream_cusecs,PatchTST,1,"{""dropout"": 0.15, ""layers"": 2, ""lr"": 0.0005, ""patch"": 10, ""stride"": 5, ""width"": 48}",13553.794532518166,4,9,13291.576543138457,27.851934700040147,58869,False
