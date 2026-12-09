@@ -1,0 +1,53 @@
+configuration,fold,country,parameter,train_origins,validation_origins,test_origins,status,reason
+A,main,India,level_m,5865,2947,2323,resumed,Verified existing compatible checkpoint
+A,main,Pakistan,downstream_cusecs,45675,22968,18445,resumed,Verified existing compatible checkpoint
+A,main,Pakistan,level_m,13552,6855,5407,resumed,Verified existing compatible checkpoint
+A,main,Pakistan,upstream_cusecs,66275,33505,26214,resumed,Verified existing compatible checkpoint
+A21,main,India,level_m,6237,2180,1710,resumed,Verified existing compatible checkpoint
+A21,main,Pakistan,downstream_cusecs,47387,15744,12654,resumed,Verified existing compatible checkpoint
+A21,main,Pakistan,level_m,14875,4926,3978,resumed,Verified existing compatible checkpoint
+A21,main,Pakistan,upstream_cusecs,71152,23979,19086,resumed,Verified existing compatible checkpoint
+B,main,India,level_m,11238,1027,1053,resumed,Verified existing compatible checkpoint
+B,main,Pakistan,downstream_cusecs,87373,7619,7179,resumed,Verified existing compatible checkpoint
+B,main,Pakistan,level_m,26302,2468,2497,resumed,Verified existing compatible checkpoint
+B,main,Pakistan,upstream_cusecs,127286,11903,11827,resumed,Verified existing compatible checkpoint
+C,main,India,level_m,15357,2740,2045,resumed,Verified existing compatible checkpoint
+C,main,Pakistan,downstream_cusecs,100046,22520,28423,resumed,Verified existing compatible checkpoint
+C,main,Pakistan,level_m,33732,6469,7338,resumed,Verified existing compatible checkpoint
+C,main,Pakistan,upstream_cusecs,151571,35069,41528,resumed,Verified existing compatible checkpoint
+D_original,main,India,level_m,12892,3311,3413,resumed,Verified existing compatible checkpoint
+D_original,main,Pakistan,downstream_cusecs,87896,31917,27719,resumed,Verified existing compatible checkpoint
+D_original,main,Pakistan,level_m,28822,9031,8233,resumed,Verified existing compatible checkpoint
+D_original,main,Pakistan,upstream_cusecs,136279,45920,39196,resumed,Verified existing compatible checkpoint
+D,fold_1,India,level_m,9707,3225,2299,resumed,Verified existing compatible checkpoint
+D,fold_1,Pakistan,downstream_cusecs,89439,10460,11819,resumed,Verified existing compatible checkpoint
+D,fold_1,Pakistan,level_m,30455,3214,3189,resumed,Verified existing compatible checkpoint
+D,fold_1,Pakistan,upstream_cusecs,135330,15928,17451,resumed,Verified existing compatible checkpoint
+D,fold_2,India,level_m,12995,2299,2740,resumed,Verified existing compatible checkpoint
+D,fold_2,Pakistan,downstream_cusecs,100046,11819,10513,resumed,Verified existing compatible checkpoint
+D,fold_2,Pakistan,level_m,33732,3189,3217,resumed,Verified existing compatible checkpoint
+D,fold_2,Pakistan,upstream_cusecs,151571,17451,17263,resumed,Verified existing compatible checkpoint
+D,fold_3,India,level_m,15357,2740,1694,resumed,Verified existing compatible checkpoint
+D,fold_3,Pakistan,downstream_cusecs,112013,10513,12256,resumed,Verified existing compatible checkpoint
+D,fold_3,Pakistan,level_m,36975,3217,3192,resumed,Verified existing compatible checkpoint
+D,fold_3,Pakistan,upstream_cusecs,169296,17263,17664,resumed,Verified existing compatible checkpoint
+E_original,main,India,level_m,10300,2212,4187,resumed,Verified existing compatible checkpoint
+E_original,main,Pakistan,downstream_cusecs,72858,14840,38040,resumed,Verified existing compatible checkpoint
+E_original,main,Pakistan,level_m,24997,5120,9353,resumed,Verified existing compatible checkpoint
+E_original,main,Pakistan,upstream_cusecs,116888,24945,47096,resumed,Verified existing compatible checkpoint
+E,main,India,level_m,15357,2740,512,resumed,Verified existing compatible checkpoint
+E,main,Pakistan,downstream_cusecs,100046,22520,6820,resumed,Verified existing compatible checkpoint
+E,main,Pakistan,level_m,33732,6469,1487,resumed,Verified existing compatible checkpoint
+E,main,Pakistan,upstream_cusecs,151571,35069,8437,resumed,Verified existing compatible checkpoint
+F,main,India,level_m,11235,2883,6124,resumed,Verified existing compatible checkpoint
+F,main,Pakistan,downstream_cusecs,84613,21149,45540,resumed,Verified existing compatible checkpoint
+F,main,Pakistan,level_m,26641,6632,14383,resumed,Verified existing compatible checkpoint
+F,main,Pakistan,upstream_cusecs,128166,32009,68603,resumed,Verified existing compatible checkpoint
+G,main,India,level_m,10229,1851,340,resumed,Verified existing compatible checkpoint
+G,main,Pakistan,downstream_cusecs,74221,15516,8544,resumed,Verified existing compatible checkpoint
+G,main,Pakistan,level_m,33732,6469,0,not_applicable,No held-out Pakistan reservoir-level station in original G design
+G,main,Pakistan,upstream_cusecs,110087,24778,12371,completed,
+H,main,India,level_m,15357,2740,2045,completed,
+H,main,Pakistan,downstream_cusecs,100046,22520,28423,completed,
+H,main,Pakistan,level_m,33732,6469,7338,completed,
+H,main,Pakistan,upstream_cusecs,151571,35069,41528,completed,
