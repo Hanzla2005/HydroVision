@@ -1,51 +1,40 @@
-# River Basin Weather Dataset
+# Weather Dataset
 
-This HydroVision dataset provides daily weather data for the same 17 Pakistan monitoring points and 3 Indian points used in the reservoir and river discharge dataset. It supports rainfall forecasting and flood prediction across the Indus Basin rivers (Indus, Jhelum, Chenab, Ravi and Sutlej).
+Daily weather data for **20 HydroVision sites: 17 in Pakistan and 3 in India**. These are the same sites used in the reservoir and river discharge dataset.
 
-## Data source and coverage
+## Coverage
 
-| Item | Details |
-|---|---|
-| Source | [NASA POWER](https://power.larc.nasa.gov/) |
-| Underlying model | MERRA-2 reanalysis (NASA GMAO) |
-| Period | 1982–2025 |
-| Frequency | Daily |
-| Points | 17 (Pakistan) and 3 (India) |
-| Spatial resolution | 0.5° latitude × 0.625° longitude (about 50 km grid) |
-| Date format | DD/MM/YYYY |
+| Country | Sites | Excel files | Dates in source files |
+|---|---:|---:|---|
+| Pakistan | 17 | 5 river workbooks | 1 Jan 1982 to Sep/Oct 2026 |
+| India | 3 | 3 site workbooks | 1 Jan 2001 to 15 Oct 2026 |
+| **Total** | **20** | **8** | Daily data |
 
-NASA POWER is a free, openly available service. Its daily meteorological data starts on 1 January 1981 and is kept close to real time. Values are model-based (reanalysis), not readings from a ground weather station, and each value represents the average of a grid cell. Stations that lie close together can fall in the same grid cell and may therefore show very similar values.
+Source: [NASA POWER](https://power.larc.nasa.gov/). Some final rows contain `-999` missing-value flags.
 
-## Data Shape
+## Files
 
-**Data shape: 17 stations in 5 Excel files, one sheet per station (Pakistan) and 3 Indian stations.**
+| Folder | File | Sites |
+|---|---|---:|
+| Pakistan_Weather_Combine_17_points | Chenab_River.xlsx | 4 |
+| Pakistan_Weather_Combine_17_points | Indus_River.xlsx | 7 |
+| Pakistan_Weather_Combine_17_points | Jhelum_River.xlsx | 2 |
+| Pakistan_Weather_Combine_17_points | Ravi_River.xlsx | 2 |
+| Pakistan_Weather_Combine_17_points | Sutlej_River.xlsx | 2 |
+| Indian_weather_Combine_3_points | Gobind_Ranjit_Sagar_Dam.xlsx | 1 |
+| Indian_weather_Combine_3_points | Pong_Dam.xlsx | 1 |
+| Indian_weather_Combine_3_points | Thein_Ranjit_Sagar_Dam.xlsx | 1 |
 
-| File | Stations (sheets) |
-|---|---|
-| Chenab | 4 |
-| Indus | 7 |
-| Jhelum | 2 |
-| Ravi | 3 |
-| Sutlej | 3 |
-| Beas | 1 |
-
-- **Columns:** each sheet has 4 columns: `Date`, `RH2M` (humidity), `T2M` (temperature) and `Rain`.
-- **Rows:** 16,337 daily rows per station, from 1 Jan 1982 to 23 Sep 2026.
-- **Longer sheets:** Qadirabad, Tarbela and Mangla have 16,359 rows. They run about three weeks longer, to mid-October 2026.
-- **Common period:** the notebook trims every station to the same end date, so each station ends up with the same 16,333 days. This is the "16,333 days" in the hyperparameters file.
-- **Total size:** about 16,300 days × 17 stations, roughly 277,000 daily records, with 3 weather values each.
-- **Model input:** after windowing, each training example is a history of up to 120 days × 5 features (log rain, temperature, humidity, and sin/cos of the time of year). Its labels are the rain 7, 15 and 21 days ahead.
+Each site has its own worksheet with four columns: `Date`, `RH2M`, `T2M` and `Rain`.
 
 ## Parameters
 
 | Column | Description | Unit |
 |---|---|---|
-| Date | Calendar date | DD/MM/YYYY |
-| T2M | Air temperature at 2 metres above the ground | °C |
-| RH2M | Relative humidity at 2 metres above the ground | % |
-| Rain | Daily precipitation (NASA POWER corrected precipitation, PRECTOTCORR) | mm/day |
-
-Some files also contain the helper columns YEAR and DOY (day of the year). These repeat information already in Date and are not needed as model inputs.
+| Date | Calendar date | Date |
+| T2M | Air temperature at 2 metres | °C |
+| RH2M | Relative humidity at 2 metres | % |
+| Rain | Daily precipitation (PRECTOTCORR) | mm/day |
 
 ## Monitoring locations
 
@@ -56,7 +45,7 @@ Some files also contain the helper columns YEAR and DOY (day of the year). These
 | Pakistan | Indus | Chashma | 32.43677 | 71.38021 |
 | Pakistan | Indus | Taunsa | 30.51295 | 70.84837 |
 | Pakistan | Indus | Guddu | 28.41889 | 69.71328 |
-| Pakistan | Indus |Sukkur | 27.68022 | 68.84562 |
+| Pakistan | Indus | Sukkur | 27.68022 | 68.84562 |
 | Pakistan | Indus | Kotri | 25.44246 | 68.31661 |
 | Pakistan | Jhelum | Mangla | 33.14179 | 73.64290 |
 | Pakistan | Jhelum | Rasul | 32.68291 | 73.51828 |
@@ -67,16 +56,18 @@ Some files also contain the helper columns YEAR and DOY (day of the year). These
 | Pakistan | Ravi | Balloki | 31.18996 | 73.88617 |
 | Pakistan | Ravi | Sidhnai | 30.57219 | 72.15742 |
 | Pakistan | Sutlej | Sulemanki | 30.37811 | 73.86636 |
-| Pakistan | Sutlej |Islam | 29.82704 | 72.54905 |
+| Pakistan | Sutlej | Islam | 29.82704 | 72.54905 |
 | India | Sutlej | Gobind Sagar-Bhakra | 31.38855077 | 76.53720479 |
 | India | Beas | Pong | 31.99344125 | 76.05174080 |
-| India | Ravi |Thein-Ranjit Sagar | 32.48447018 | 75.76540312 |
+| India | Ravi | Thein-Ranjit Sagar | 32.48447018 | 75.76540312 |
 
 Coordinates are the project-selected Google Maps coordinates of each point, the same as in the reservoir and river discharge dataset.
 
-## Dataset files
+## Current experiment coverage
 
-The dataset is organised as five Excel workbooks, one per river: `Indus_River.xlsx`, `Jhelum_River.xlsx`, `Chenab_River.xlsx`, `Ravi_River.xlsx` and `Sutlej_River.xlsx`. Each station has its own worksheet. The workbooks contain the downloaded NASA POWER values, not a model-ready preprocessed dataset. Rows with missing values should be checked and cleaned before modelling. Also, 3 separate excel files for Indian side points.
+The saved [Phase I rainfall experiment](../../phase_1/weather_forecasting/scripts/Rainfall_Forecast_All_Stations.ipynb) used **17 Pakistani sites**, loaded from the five river workbooks. Its common data period is **1 Jan 1982 to 19 Sep 2026**, or **16,333 days per site**.
+
+The three Indian site files are present in this dataset but are **not included in the saved experiment results**. A 20-site experiment requires loading these files and running the models for those sites. See the [weather experiment README](../../phase_1/weather_forecasting/) for the recorded run coverage.
 
 ## Acknowledgement
 
