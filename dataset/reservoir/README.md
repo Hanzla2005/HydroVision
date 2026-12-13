@@ -29,7 +29,7 @@ Reservoir level parameters apply to the six reservoir storage points. The remain
 | Country | River | Point | Latitude | Longitude |
 |---|--- | --- |---:|---:|
 | Pakistan | Indus | Tarbela | 34.08970 | 72.69698 |
-| Pakistan | Kabul | Nowshera | — | — |
+| Pakistan | Kabul | Nowshera | 34.00691 | 71.97766 |
 | Pakistan | Indus | Kalabagh | 32.92017 | 71.51907 |
 | Pakistan | Indus | Chashma | 32.43677 | 71.38021 |
 | Pakistan | Indus | Taunsa | 30.51295 | 70.84837 |
@@ -50,7 +50,7 @@ Reservoir level parameters apply to the six reservoir storage points. The remain
 | India | Beas | Pong | 31.99344125 | 76.05174080 |
 | India | Ravi |Thein-Ranjit Sagar | 32.48447018 | 75.76540312 |
 
-Pakistani coordinates are project-selected Google Maps coordinates; Indian coordinates are from CWC. The exact Nowshera Bridge gauge coordinates are pending verification.
+Pakistani coordinates are project-selected Google Maps coordinates; Indian coordinates are from CWC. Nowshera uses the project-provided coordinates (34.00691, 71.97766).
 
 ## Dataset files
 
