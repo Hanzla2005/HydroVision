@@ -1,0 +1,13 @@
+configuration,country,parameter,model,horizon_days,test_mae,persistence_mae,bias,persistence_skill
+C1,India,water_level,XGBoost,3,0.402,0.466,-0.167,0.131
+C1,India,water_level,XGBoost,7,0.759,1.036,-0.344,0.255
+C1,India,water_level,XGBoost,21,2.188,2.856,-1.119,0.216
+C1,Pakistan,downstream_discharge,N-BEATS,3,11195.358,10845.589,-2634.115,-0.039
+C1,Pakistan,downstream_discharge,N-BEATS,7,15555.230,16493.907,-4845.115,0.059
+C1,Pakistan,downstream_discharge,N-BEATS,21,21543.576,27057.765,-7482.133,0.198
+C1,Pakistan,upstream_discharge,N-BEATS,3,9825.752,9283.838,-2697.837,-0.052
+C1,Pakistan,upstream_discharge,N-BEATS,7,13554.423,14143.553,-2863.250,0.045
+C1,Pakistan,upstream_discharge,N-BEATS,21,19357.996,23921.951,-7010.650,0.177
+C1,Pakistan,water_level,N-BEATS,3,0.741,0.791,0.122,0.036
+C1,Pakistan,water_level,N-BEATS,7,1.337,1.604,-0.126,0.139
+C1,Pakistan,water_level,N-BEATS,21,3.358,3.860,-0.499,0.124
