@@ -1,0 +1,337 @@
+configuration,country,parameter,model,alpha,validation_scaled_MAE,selected,trial,parameters,selected_rounds,selected_epoch,epochs_run,seconds,train_used,validation_origins,test_origins
+C1,Pakistan,upstream_discharge,Ridge Regression,0.01,0.4065473221506621,False,,,,,,,,,
+C1,Pakistan,upstream_discharge,Ridge Regression,0.1,0.4064838564492776,False,,,,,,,,,
+C1,Pakistan,upstream_discharge,Ridge Regression,1.0,0.4065922840849076,False,,,,,,,,,
+C1,Pakistan,upstream_discharge,Ridge Regression,10.0,0.4058462029672972,False,,,,,,,,,
+C1,Pakistan,upstream_discharge,Ridge Regression,100.0,0.4027918797906564,True,,,,,,,,,
+C1,Pakistan,downstream_discharge,Ridge Regression,0.01,0.6117536666847875,False,,,,,,,,,
+C1,Pakistan,downstream_discharge,Ridge Regression,0.1,0.610814273744892,False,,,,,,,,,
+C1,Pakistan,downstream_discharge,Ridge Regression,1.0,0.6074934911223224,False,,,,,,,,,
+C1,Pakistan,downstream_discharge,Ridge Regression,10.0,0.6036240763327476,False,,,,,,,,,
+C1,Pakistan,downstream_discharge,Ridge Regression,100.0,0.5943878545046891,True,,,,,,,,,
+C1,Pakistan,water_level,Ridge Regression,0.01,0.2095637213013573,False,,,,,,,,,
+C1,Pakistan,water_level,Ridge Regression,0.1,0.2094514147136031,False,,,,,,,,,
+C1,Pakistan,water_level,Ridge Regression,1.0,0.2086289530053246,False,,,,,,,,,
+C1,Pakistan,water_level,Ridge Regression,10.0,0.2065703399375809,False,,,,,,,,,
+C1,Pakistan,water_level,Ridge Regression,100.0,0.2065172890284018,True,,,,,,,,,
+C1,India,water_level,Ridge Regression,0.01,0.0994327495725708,False,,,,,,,,,
+C1,India,water_level,Ridge Regression,0.1,0.0946309004470595,False,,,,,,,,,
+C1,India,water_level,Ridge Regression,1.0,0.0892009099461221,True,,,,,,,,,
+C1,India,water_level,Ridge Regression,10.0,0.0905794442727879,False,,,,,,,,,
+C1,India,water_level,Ridge Regression,100.0,0.0994729525165013,False,,,,,,,,,
+C2,Pakistan,upstream_discharge,Ridge Regression,0.01,0.540926484556883,False,,,,,,,,,
+C2,Pakistan,upstream_discharge,Ridge Regression,0.1,0.5407904891688903,False,,,,,,,,,
+C2,Pakistan,upstream_discharge,Ridge Regression,1.0,0.5397686875910638,False,,,,,,,,,
+C2,Pakistan,upstream_discharge,Ridge Regression,10.0,0.5375270014940826,False,,,,,,,,,
+C2,Pakistan,upstream_discharge,Ridge Regression,100.0,0.5325952770135757,True,,,,,,,,,
+C2,Pakistan,downstream_discharge,Ridge Regression,0.01,0.5949547619226565,False,,,,,,,,,
+C2,Pakistan,downstream_discharge,Ridge Regression,0.1,0.592406710086443,False,,,,,,,,,
+C2,Pakistan,downstream_discharge,Ridge Regression,1.0,0.5889316482141912,False,,,,,,,,,
+C2,Pakistan,downstream_discharge,Ridge Regression,10.0,0.5818672729305348,False,,,,,,,,,
+C2,Pakistan,downstream_discharge,Ridge Regression,100.0,0.5677112976515325,True,,,,,,,,,
+C2,Pakistan,water_level,Ridge Regression,0.01,0.3105582319081976,False,,,,,,,,,
+C2,Pakistan,water_level,Ridge Regression,0.1,0.3103959804591903,False,,,,,,,,,
+C2,Pakistan,water_level,Ridge Regression,1.0,0.3098657175508818,True,,,,,,,,,
+C2,Pakistan,water_level,Ridge Regression,10.0,0.3120226388060648,False,,,,,,,,,
+C2,Pakistan,water_level,Ridge Regression,100.0,0.3237203084395328,False,,,,,,,,,
+C2,India,water_level,Ridge Regression,0.01,0.1235658819263219,False,,,,,,,,,
+C2,India,water_level,Ridge Regression,0.1,0.0993911233041475,False,,,,,,,,,
+C2,India,water_level,Ridge Regression,1.0,0.0823729829695188,True,,,,,,,,,
+C2,India,water_level,Ridge Regression,10.0,0.0930091653200787,False,,,,,,,,,
+C2,India,water_level,Ridge Regression,100.0,0.120931445956168,False,,,,,,,,,
+C3,Pakistan,upstream_discharge,Ridge Regression,0.01,0.423859220890732,False,,,,,,,,,
+C3,Pakistan,upstream_discharge,Ridge Regression,0.1,0.4239361575075395,False,,,,,,,,,
+C3,Pakistan,upstream_discharge,Ridge Regression,1.0,0.4234559896569119,False,,,,,,,,,
+C3,Pakistan,upstream_discharge,Ridge Regression,10.0,0.4208845730763669,False,,,,,,,,,
+C3,Pakistan,upstream_discharge,Ridge Regression,100.0,0.4135015179637556,True,,,,,,,,,
+C3,Pakistan,downstream_discharge,Ridge Regression,0.01,0.6357124226189501,False,,,,,,,,,
+C3,Pakistan,downstream_discharge,Ridge Regression,0.1,0.6346437583335067,False,,,,,,,,,
+C3,Pakistan,downstream_discharge,Ridge Regression,1.0,0.630280340536731,False,,,,,,,,,
+C3,Pakistan,downstream_discharge,Ridge Regression,10.0,0.6219908407412967,False,,,,,,,,,
+C3,Pakistan,downstream_discharge,Ridge Regression,100.0,0.6023827805935822,True,,,,,,,,,
+C3,Pakistan,water_level,Ridge Regression,0.01,0.2101301158351138,False,,,,,,,,,
+C3,Pakistan,water_level,Ridge Regression,0.1,0.209959014996676,False,,,,,,,,,
+C3,Pakistan,water_level,Ridge Regression,1.0,0.2090452402487982,False,,,,,,,,,
+C3,Pakistan,water_level,Ridge Regression,10.0,0.2069197401892021,False,,,,,,,,,
+C3,Pakistan,water_level,Ridge Regression,100.0,0.2064567601922847,True,,,,,,,,,
+C3,India,water_level,Ridge Regression,0.01,0.0994327495725644,False,,,,,,,,,
+C3,India,water_level,Ridge Regression,0.1,0.0946309004471007,False,,,,,,,,,
+C3,India,water_level,Ridge Regression,1.0,0.0892009099461352,True,,,,,,,,,
+C3,India,water_level,Ridge Regression,10.0,0.090579444272788,False,,,,,,,,,
+C3,India,water_level,Ridge Regression,100.0,0.0994729525165008,False,,,,,,,,,
+C4,Pakistan,upstream_discharge,Ridge Regression,0.01,0.6839645097531173,True,,,,,,,,,
+C4,Pakistan,upstream_discharge,Ridge Regression,0.1,0.6840242013952502,False,,,,,,,,,
+C4,Pakistan,upstream_discharge,Ridge Regression,1.0,0.6870426904624227,False,,,,,,,,,
+C4,Pakistan,upstream_discharge,Ridge Regression,10.0,0.6903345968233596,False,,,,,,,,,
+C4,Pakistan,upstream_discharge,Ridge Regression,100.0,0.6859364929068965,False,,,,,,,,,
+C4,Pakistan,downstream_discharge,Ridge Regression,0.01,1.0270178856519658,False,,,,,,,,,
+C4,Pakistan,downstream_discharge,Ridge Regression,0.1,1.0251819192711076,False,,,,,,,,,
+C4,Pakistan,downstream_discharge,Ridge Regression,1.0,1.0191248623443914,False,,,,,,,,,
+C4,Pakistan,downstream_discharge,Ridge Regression,10.0,1.0150568857119002,False,,,,,,,,,
+C4,Pakistan,downstream_discharge,Ridge Regression,100.0,1.0000684494282035,True,,,,,,,,,
+C4,Pakistan,water_level,Ridge Regression,0.01,0.2066000455711966,False,,,,,,,,,
+C4,Pakistan,water_level,Ridge Regression,0.1,0.2064592806983037,False,,,,,,,,,
+C4,Pakistan,water_level,Ridge Regression,1.0,0.2053997735467765,False,,,,,,,,,
+C4,Pakistan,water_level,Ridge Regression,10.0,0.2023579798525339,False,,,,,,,,,
+C4,Pakistan,water_level,Ridge Regression,100.0,0.2003217196416651,True,,,,,,,,,
+C4,India,water_level,Ridge Regression,0.01,0.1025906375398956,False,,,,,,,,,
+C4,India,water_level,Ridge Regression,0.1,0.0986087104967702,False,,,,,,,,,
+C4,India,water_level,Ridge Regression,1.0,0.0911820671452647,False,,,,,,,,,
+C4,India,water_level,Ridge Regression,10.0,0.089997714241006,True,,,,,,,,,
+C4,India,water_level,Ridge Regression,100.0,0.0984188326296127,False,,,,,,,,,
+C2,Pakistan,downstream_discharge,LSTM,,0.5130624255243178,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,3.2923061229998893,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,LSTM,,0.5071232785506092,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,13.0,14.0,4.695196725000187,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,LSTM,,0.501018610768464,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,11.0,14.0,2.315201880999666,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,LSTM,,0.4983965645086231,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,12.0,14.0,4.715730931000053,5616.0,5997.0,7410.0
+C1,Pakistan,water_level,LightGBM,,0.1707360882735566,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[65, 80, 73]",,,0.3705238399998052,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,LightGBM,,0.1694570004438494,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[74, 80, 55]",,,0.4435478229997898,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,LightGBM,,0.1710321873028654,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[36, 79, 33]",,,0.2759173610002108,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,LightGBM,,0.1685797525323268,True,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[75, 78, 28]",,,0.3318111639996459,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,LSTM,,0.1983379498865402,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,3.723150091000207,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,LSTM,,0.1976992574154054,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,10.0,14.0,5.2391523910000615,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,LSTM,,0.1980040131708527,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,5.0,9.0,1.7267048079997949,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,LSTM,,0.1972077661005778,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,14.0,14.0,6.363517717000377,6747.0,6469.0,7338.0
+C4,Pakistan,upstream_discharge,LSTM,,0.3683923198903372,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,6.0,10.0,8.102536831999714,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,LSTM,,0.3691618217718975,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,1.0,5.0,11.963967923999917,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,LSTM,,0.3663290075481741,True,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,1.0,5.0,4.11666066700036,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,LSTM,,0.3692561245644826,False,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,1.0,5.0,10.721295620999626,30322.0,35069.0,41528.0
+C2,Pakistan,water_level,N-BEATS,,0.3821848256742186,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,5.0,9.0,0.1323555710000619,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,N-BEATS,,0.3142832910911077,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,14.0,14.0,0.3745622790002016,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,N-BEATS,,0.3032500511980027,True,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,14.0,14.0,0.2460962670002118,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,N-BEATS,,0.3588408432513317,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,1.0,5.0,0.1377514010000595,1338.0,1293.0,1508.0
+C1,Pakistan,downstream_discharge,LightGBM,,0.469198839860087,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[80, 80, 79]",,,1.4762140240000008,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,LightGBM,,0.4651866823606452,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[80, 80, 80]",,,1.5445472050000717,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,LightGBM,,0.4684651140016178,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[33, 50, 59]",,,1.1000416249999034,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,LightGBM,,0.4639563604038604,True,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[34, 80, 79]",,,1.347065824999845,22063.0,24690.0,30955.0
+C4,India,water_level,N-BEATS,,0.1109032035530133,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,12.0,14.0,0.551384097999744,3073.0,2740.0,2045.0
+C4,India,water_level,N-BEATS,,0.105212137323082,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,8.0,12.0,0.6216254670002854,3073.0,2740.0,2045.0
+C4,India,water_level,N-BEATS,,0.1037777591745579,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,12.0,14.0,0.422071846000108,3073.0,2740.0,2045.0
+C4,India,water_level,N-BEATS,,0.1001106496213053,True,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,14.0,14.0,0.7444376419998662,3073.0,2740.0,2045.0
+C2,Pakistan,downstream_discharge,XGBoost,,0.4841424237969968,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 79, 75]",,,0.526601577999827,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,XGBoost,,0.4846607855143097,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[80, 79, 80]",,,0.6441742909996719,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,XGBoost,,0.4803073215551905,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[56, 80, 46]",,,0.4442939040000055,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,XGBoost,,0.4846649145781285,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[41, 73, 48]",,,0.4999212739999166,5616.0,5997.0,7410.0
+C2,India,water_level,XGBoost,,0.0822270900446283,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 59, 79]",,,0.1303889069999968,625.0,607.0,518.0
+C2,India,water_level,XGBoost,,0.0816941253708199,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[63, 59, 76]",,,0.1723799070000495,625.0,607.0,518.0
+C2,India,water_level,XGBoost,,0.0812171980421093,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[48, 43, 57]",,,0.0904237699996883,625.0,607.0,518.0
+C2,India,water_level,XGBoost,,0.0818879832447556,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[31, 20, 57]",,,0.1088787339999726,625.0,607.0,518.0
+C3,Pakistan,water_level,LightGBM,,0.1704458572917303,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[66, 80, 61]",,,0.7918719019999116,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,LightGBM,,0.1685236164182247,True,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[80, 78, 52]",,,0.9276729090001936,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,LightGBM,,0.1707662634696896,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[60, 75, 29]",,,0.6648962859999301,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,LightGBM,,0.1692489043456424,False,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[79, 77, 26]",,,0.7435335059999488,6747.0,6469.0,7338.0
+C1,Pakistan,upstream_discharge,LightGBM,,0.313952351127869,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[36, 47, 77]",,,1.3324651339999036,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,LightGBM,,0.3124353464743009,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[50, 50, 77]",,,1.6099093929997252,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,LightGBM,,0.3135443118676142,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[23, 23, 59]",,,1.025924366000254,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,LightGBM,,0.308585621014101,True,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[21, 79, 59]",,,1.4649060369997642,30322.0,35069.0,41528.0
+C4,India,water_level,LightGBM,,0.0730978565787073,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[80, 80, 80]",,,0.1709097000002657,3073.0,2740.0,2045.0
+C4,India,water_level,LightGBM,,0.0723008439786234,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[79, 80, 80]",,,0.1968703580000692,3073.0,2740.0,2045.0
+C4,India,water_level,LightGBM,,0.0716087818747445,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[80, 80, 80]",,,0.1828146820002985,3073.0,2740.0,2045.0
+C4,India,water_level,LightGBM,,0.0714976128975884,True,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[80, 79, 80]",,,0.2043449249999867,3073.0,2740.0,2045.0
+C1,India,water_level,N-BEATS,,0.1163222129128329,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,9.0,13.0,0.4040894639997532,3073.0,2740.0,2045.0
+C1,India,water_level,N-BEATS,,0.1140910017824418,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,8.0,12.0,0.6903995829998166,3073.0,2740.0,2045.0
+C1,India,water_level,N-BEATS,,0.1125067136925599,True,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,7.0,11.0,0.3673110659997292,3073.0,2740.0,2045.0
+C1,India,water_level,N-BEATS,,0.1194858469433016,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,9.0,13.0,0.7709784369999397,3073.0,2740.0,2045.0
+C2,Pakistan,downstream_discharge,LightGBM,,0.4813496205793959,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[66, 78, 80]",,,0.3519103290000203,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,LightGBM,,0.4810139086911891,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[59, 76, 80]",,,0.3947942270001476,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,LightGBM,,0.4772546289622955,True,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[57, 80, 48]",,,0.2962275449999652,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,LightGBM,,0.4790545126175503,False,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[45, 68, 45]",,,0.3032058019998658,5616.0,5997.0,7410.0
+C1,Pakistan,downstream_discharge,N-BEATS,,0.4750279705830086,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,8.0,12.0,3.635044615999959,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,N-BEATS,,0.4710247255845975,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,11.0,14.0,8.424902197999927,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,N-BEATS,,0.4773777970602191,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,5.0,9.0,2.968295109999872,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,N-BEATS,,0.470756654728764,True,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,11.0,14.0,6.47017160500036,22063.0,24690.0,30955.0
+C3,Pakistan,water_level,LSTM,,0.194434009616767,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,3.955340105999767,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,LSTM,,0.193420973111867,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,14.0,14.0,5.9447831070001484,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,LSTM,,0.1935042643623341,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,11.0,14.0,3.018257455999901,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,LSTM,,0.1898113643468243,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,14.0,14.0,5.9252942449998045,6747.0,6469.0,7338.0
+C4,Pakistan,upstream_discharge,LightGBM,,0.3459299507653519,True,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[7, 5, 64]",,,0.81757176300016,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,LightGBM,,0.351791249211597,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[8, 1, 22]",,,0.5246439570000803,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,LightGBM,,0.3469416447947497,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[7, 8, 22]",,,0.5463233400005265,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,LightGBM,,0.3489687945342504,False,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[3, 1, 12]",,,0.4013513970003259,30322.0,35069.0,41528.0
+C1,India,water_level,LightGBM,,0.0726966043063335,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[80, 80, 79]",,,0.1783212189998266,3073.0,2740.0,2045.0
+C1,India,water_level,LightGBM,,0.0725024215090144,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[80, 80, 80]",,,0.2212610449996646,3073.0,2740.0,2045.0
+C1,India,water_level,LightGBM,,0.0712000750777389,True,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[80, 80, 79]",,,0.1844256409999616,3073.0,2740.0,2045.0
+C1,India,water_level,LightGBM,,0.0715735489051055,False,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[73, 80, 79]",,,0.2641275410001071,3073.0,2740.0,2045.0
+C3,Pakistan,downstream_discharge,LightGBM,,0.4673164644256256,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[79, 79, 79]",,,2.754517008000221,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,LightGBM,,0.4640287559429603,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[46, 80, 78]",,,2.6354175690003103,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,LightGBM,,0.4596110369019556,True,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[80, 66, 80]",,,2.4798479639994184,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,LightGBM,,0.459728126132057,False,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[66, 65, 79]",,,2.666505423999297,22063.0,24690.0,30955.0
+C2,Pakistan,upstream_discharge,XGBoost,,0.4635217913166504,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 80, 80]",,,0.506643425999755,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,XGBoost,,0.4611977363511966,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[80, 80, 80]",,,0.6349579450002238,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,XGBoost,,0.4569800764260973,False,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[77, 67, 80]",,,0.5123364070000207,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,XGBoost,,0.4559169280982907,True,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[71, 74, 80]",,,0.5958753439999782,6391.0,7238.0,8556.0
+C4,Pakistan,upstream_discharge,N-BEATS,,0.3508006532424512,True,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,4.0,8.0,4.2999889599996095,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,N-BEATS,,0.3516500960152152,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,5.0,9.0,7.175148320000517,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,N-BEATS,,0.3518693468833644,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,4.0,8.0,3.228896084000553,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,N-BEATS,,0.3515442942218517,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,5.0,9.0,6.290059775999907,30322.0,35069.0,41528.0
+C1,India,water_level,XGBoost,,0.0740506106193371,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 80, 80]",,,0.2578458660000251,3073.0,2740.0,2045.0
+C1,India,water_level,XGBoost,,0.0728586165442459,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[80, 79, 80]",,,0.3690102840000691,3073.0,2740.0,2045.0
+C1,India,water_level,XGBoost,,0.0715885024578758,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[80, 79, 80]",,,0.2229901569999128,3073.0,2740.0,2045.0
+C1,India,water_level,XGBoost,,0.0728349633514935,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[80, 68, 71]",,,0.2980712479998146,3073.0,2740.0,2045.0
+C4,Pakistan,downstream_discharge,LSTM,,0.5522535536725731,True,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,3.0,7.0,4.093849873999716,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,LSTM,,0.5557935680930329,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,4.0,8.0,13.207712680999975,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,LSTM,,0.5537736848260757,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,1.0,5.0,2.751355555000373,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,LSTM,,0.5578782342025101,False,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,1.0,5.0,7.2765339890002,22063.0,24690.0,30955.0
+C2,Pakistan,downstream_discharge,N-BEATS,,0.4893623050328294,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,12.0,14.0,0.8225112979998812,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,N-BEATS,,0.4855800354845531,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,13.0,14.0,1.569560346999879,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,N-BEATS,,0.4862880426699009,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,7.0,11.0,0.6495367769998666,5616.0,5997.0,7410.0
+C2,Pakistan,downstream_discharge,N-BEATS,,0.4841800938066001,True,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,7.0,11.0,1.1782577589997345,5616.0,5997.0,7410.0
+C2,India,water_level,LightGBM,,0.0790792121710818,True,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[80, 72, 80]",,,0.0901159879999795,625.0,607.0,518.0
+C2,India,water_level,LightGBM,,0.0795306745698271,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[79, 64, 80]",,,0.080889556999864,625.0,607.0,518.0
+C2,India,water_level,LightGBM,,0.079978749672283,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[47, 33, 49]",,,0.048011580000093,625.0,607.0,518.0
+C2,India,water_level,LightGBM,,0.07932116447054,False,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[34, 37, 43]",,,0.0520449999999073,625.0,607.0,518.0
+C3,India,water_level,LightGBM,,0.0728804220561725,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[79, 80, 79]",,,0.3148851600003581,3073.0,2740.0,2045.0
+C3,India,water_level,LightGBM,,0.0723613402158102,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[80, 80, 80]",,,0.3725035129996286,3073.0,2740.0,2045.0
+C3,India,water_level,LightGBM,,0.0714661174026826,True,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[79, 76, 55]",,,0.2952269990000786,3073.0,2740.0,2045.0
+C3,India,water_level,LightGBM,,0.0717189612994548,False,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[79, 73, 56]",,,0.3193971350001447,3073.0,2740.0,2045.0
+C2,Pakistan,upstream_discharge,LSTM,,0.4970371602698589,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,13.0,14.0,3.96257279800011,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,LSTM,,0.4779805772999119,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,14.0,14.0,5.921795162999842,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,LSTM,,0.4792058700070276,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,14.0,14.0,3.0201701179998963,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,LSTM,,0.4687358140960636,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,11.0,14.0,5.624538980000125,6391.0,7238.0,8556.0
+C4,Pakistan,downstream_discharge,XGBoost,,0.5365494825107707,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[14, 15, 22]",,,0.7246452979998139,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,XGBoost,,0.5364898891238935,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[15, 3, 19]",,,0.6778740400004608,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,XGBoost,,0.5356166023886184,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[14, 10, 7]",,,0.574820911999268,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,XGBoost,,0.5370380200891453,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[12, 3, 13]",,,0.6030031489999601,22063.0,24690.0,30955.0
+C3,Pakistan,upstream_discharge,XGBoost,,0.3159380561765202,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[79, 80, 80]",,,7.046500425999511,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,XGBoost,,0.3134346963333245,True,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[80, 46, 80]",,,7.312061607000032,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,XGBoost,,0.3143683187662953,False,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[78, 67, 49]",,,6.382234033000714,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,XGBoost,,0.3166938140435856,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[61, 25, 52]",,,5.410024272000555,30322.0,35069.0,41528.0
+C3,Pakistan,downstream_discharge,XGBoost,,0.4694316006042372,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 73, 80]",,,4.655367297000339,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,XGBoost,,0.4706126508717378,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[51, 80, 80]",,,4.450195729999905,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,XGBoost,,0.4660555123425651,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[28, 38, 59]",,,2.470120986999973,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,XGBoost,,0.4722368563492704,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[41, 63, 48]",,,3.6309458879995873,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,LightGBM,,0.5288362497218683,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[24, 22, 19]",,,0.6366204280002421,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,LightGBM,,0.527246763191104,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[21, 20, 19]",,,0.6231567149998227,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,LightGBM,,0.5301247554208849,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[10, 10, 8]",,,0.4082658349998382,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,LightGBM,,0.5239572193958435,True,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[9, 49, 8]",,,0.638653942000019,22063.0,24690.0,30955.0
+C3,Pakistan,water_level,N-BEATS,,0.1898428425675394,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,12.0,14.0,1.6432843120001053,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,N-BEATS,,0.1856567871729585,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,12.0,14.0,1.4773352349998277,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,N-BEATS,,0.1869132469230947,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,12.0,14.0,0.8865750499999194,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,N-BEATS,,0.184069607743527,True,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,12.0,14.0,1.6866566180001428,6747.0,6469.0,7338.0
+C2,Pakistan,water_level,LightGBM,,0.2310966122180012,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[54, 46, 35]",,,0.1110638720001588,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,LightGBM,,0.2261834703114385,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[46, 80, 66]",,,0.1361703400002625,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,LightGBM,,0.2277349040771896,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[55, 22, 34]",,,0.0856758859999899,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,LightGBM,,0.2243867438660704,True,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[20, 45, 38]",,,0.0919364100000166,1338.0,1293.0,1508.0
+C3,Pakistan,upstream_discharge,LSTM,,0.3326948935316069,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,14.403591053999662,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,LSTM,,0.3312579559693815,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,14.0,14.0,27.42644006800037,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,LSTM,,0.3243155270501702,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,14.0,14.0,13.856706167000084,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,LSTM,,0.3229017949451193,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,14.0,14.0,26.06333062399972,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,XGBoost,,0.354813046786997,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[11, 10, 14]",,,0.7690026880000005,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,XGBoost,,0.3541926919908192,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[9, 1, 16]",,,0.7354087769999751,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,XGBoost,,0.3541614983182231,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[3, 7, 11]",,,0.640719732999969,30322.0,35069.0,41528.0
+C4,Pakistan,upstream_discharge,XGBoost,,0.3545824872279077,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[5, 1, 8]",,,0.616236210000352,30322.0,35069.0,41528.0
+C4,India,water_level,XGBoost,,0.0744345140898917,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 80, 80]",,,0.2815734380001231,3073.0,2740.0,2045.0
+C4,India,water_level,XGBoost,,0.0735655826753874,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[80, 80, 80]",,,0.34155525999995,3073.0,2740.0,2045.0
+C4,India,water_level,XGBoost,,0.0725614714483351,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[61, 75, 80]",,,0.2157551270001931,3073.0,2740.0,2045.0
+C4,India,water_level,XGBoost,,0.0729280794619539,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[50, 77, 56]",,,0.2939966310000272,3073.0,2740.0,2045.0
+C1,India,water_level,LSTM,,0.1250034319548128,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,2.107540771999993,3073.0,2740.0,2045.0
+C1,India,water_level,LSTM,,0.1149064512969,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,13.0,14.0,2.497705338999822,3073.0,2740.0,2045.0
+C1,India,water_level,LSTM,,0.1161107566499016,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,9.0,13.0,1.335380160999648,3073.0,2740.0,2045.0
+C1,India,water_level,LSTM,,0.1149057655679012,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,9.0,13.0,2.349526544000128,3073.0,2740.0,2045.0
+C2,Pakistan,water_level,XGBoost,,0.2296795332645755,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[60, 73, 62]",,,0.1816329040002529,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,XGBoost,,0.2278543310268919,True,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[19, 34, 78]",,,0.1734706309998728,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,XGBoost,,0.2289686434830318,False,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[26, 35, 33]",,,0.1024610300000858,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,XGBoost,,0.2297871598159553,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[13, 17, 15]",,,0.0878798700000516,1338.0,1293.0,1508.0
+C4,India,water_level,LSTM,,0.1283752692634886,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,2.2120088990000117,3073.0,2740.0,2045.0
+C4,India,water_level,LSTM,,0.1161420550594081,True,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,12.0,14.0,3.065352764000181,3073.0,2740.0,2045.0
+C4,India,water_level,LSTM,,0.1175947640681624,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,12.0,14.0,1.3234721179996995,3073.0,2740.0,2045.0
+C4,India,water_level,LSTM,,0.1165513267477828,False,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,7.0,11.0,2.1529703750002227,3073.0,2740.0,2045.0
+C1,Pakistan,upstream_discharge,LSTM,,0.3369632595056887,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,9.0,13.0,10.144214303999888,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,LSTM,,0.3330026597825214,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,13.0,14.0,20.867744437000056,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,LSTM,,0.3276275706815857,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,9.0,13.0,9.828203845999724,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,LSTM,,0.3268615671948535,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,7.0,11.0,17.936861901000157,30322.0,35069.0,41528.0
+C1,Pakistan,water_level,XGBoost,,0.1731259953397047,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 80, 77]",,,0.4407422280000901,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,XGBoost,,0.168977045636483,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[52, 79, 55]",,,0.4934819210002388,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,XGBoost,,0.17343728149599,False,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[78, 80, 29]",,,0.4054216560002714,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,XGBoost,,0.1687594754545883,True,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[51, 45, 24]",,,0.364312874999996,6747.0,6469.0,7338.0
+C3,India,water_level,N-BEATS,,0.1163222129128329,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,9.0,13.0,0.3653628809997826,3073.0,2740.0,2045.0
+C3,India,water_level,N-BEATS,,0.1140910017824418,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,8.0,12.0,0.5481604259998676,3073.0,2740.0,2045.0
+C3,India,water_level,N-BEATS,,0.1125067136925599,True,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,7.0,11.0,0.3086024019999058,3073.0,2740.0,2045.0
+C3,India,water_level,N-BEATS,,0.1194858469433016,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,9.0,13.0,0.602709400999629,3073.0,2740.0,2045.0
+C3,Pakistan,upstream_discharge,LightGBM,,0.3140789257567172,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[40, 79, 80]",,,3.123634146999848,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,LightGBM,,0.3119815256237487,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[50, 71, 64]",,,3.573251204999906,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,LightGBM,,0.3129309470740203,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[27, 63, 80]",,,2.8124781370001983,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,LightGBM,,0.309387069962282,True,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[65, 49, 73]",,,3.2402942489998168,30322.0,35069.0,41528.0
+C3,India,water_level,LSTM,,0.1168707289666847,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,1.4051023420001911,3073.0,2740.0,2045.0
+C3,India,water_level,LSTM,,0.1175307324857978,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,13.0,14.0,2.652765128000283,3073.0,2740.0,2045.0
+C3,India,water_level,LSTM,,0.1149999698506537,True,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,9.0,13.0,1.2941331179999906,3073.0,2740.0,2045.0
+C3,India,water_level,LSTM,,0.1154931860958586,False,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,9.0,13.0,2.2385871109995605,3073.0,2740.0,2045.0
+C2,Pakistan,upstream_discharge,N-BEATS,,0.466491940916846,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,11.0,14.0,0.9834742729999562,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,N-BEATS,,0.4644125759692131,True,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,10.0,14.0,1.714164233000247,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,N-BEATS,,0.4644595224612467,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,12.0,14.0,0.8993451370001821,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,N-BEATS,,0.4690702731392676,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,14.0,14.0,1.7561877449998065,6391.0,7238.0,8556.0
+C4,Pakistan,water_level,LSTM,,0.2007257956395557,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,4.126411091000136,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,LSTM,,0.2000950007312079,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,12.0,14.0,5.76960524199967,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,LSTM,,0.1999886435389228,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,12.0,14.0,2.671863728000062,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,LSTM,,0.1999707171861993,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,14.0,14.0,5.527182361000087,6747.0,6469.0,7338.0
+C3,India,water_level,XGBoost,,0.0737991173833365,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 80, 79]",,,0.6656159179997303,3073.0,2740.0,2045.0
+C3,India,water_level,XGBoost,,0.0729949593448272,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[80, 80, 78]",,,0.8576834380000946,3073.0,2740.0,2045.0
+C3,India,water_level,XGBoost,,0.071274798314364,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[80, 80, 79]",,,0.6175582830001076,3073.0,2740.0,2045.0
+C3,India,water_level,XGBoost,,0.0725494263107636,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[80, 80, 52]",,,0.6275853739998638,3073.0,2740.0,2045.0
+C1,Pakistan,downstream_discharge,LSTM,,0.4881975332284158,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,11.0,14.0,9.077145967999968,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,LSTM,,0.4874772568267142,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,11.0,14.0,15.784738887000003,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,LSTM,,0.4833731251396066,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,11.0,14.0,8.204543401999672,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,LSTM,,0.4824259776807527,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,6.0,10.0,11.735534392000318,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,XGBoost,,0.4720485728690374,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[67, 79, 80]",,,2.102348521999829,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,XGBoost,,0.4698271393383778,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[79, 80, 80]",,,2.299474406000172,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,XGBoost,,0.4679826545101021,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[53, 72, 54]",,,1.613420333999784,22063.0,24690.0,30955.0
+C1,Pakistan,downstream_discharge,XGBoost,,0.4785061172081261,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[15, 22, 78]",,,1.331420966999758,22063.0,24690.0,30955.0
+C1,Pakistan,water_level,N-BEATS,,0.1898428425675394,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,12.0,14.0,0.9591465950002204,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,N-BEATS,,0.1856567871729585,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,12.0,14.0,1.7510962470000777,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,N-BEATS,,0.1869132469230947,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,12.0,14.0,0.8537825589996828,6747.0,6469.0,7338.0
+C1,Pakistan,water_level,N-BEATS,,0.184069607743527,True,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,12.0,14.0,1.4609171880001668,6747.0,6469.0,7338.0
+C3,Pakistan,upstream_discharge,N-BEATS,,0.3211208390376932,True,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,10.0,14.0,6.683101994000026,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,N-BEATS,,0.3248744482452831,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,7.0,11.0,7.315296750000016,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,N-BEATS,,0.3225148081800831,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,8.0,12.0,4.735957831999258,30322.0,35069.0,41528.0
+C3,Pakistan,upstream_discharge,N-BEATS,,0.3232895906294186,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,10.0,14.0,8.745834834999187,30322.0,35069.0,41528.0
+C2,India,water_level,LSTM,,0.1332329206857768,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,1.098647807999896,625.0,607.0,518.0
+C2,India,water_level,LSTM,,0.1102603822821753,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,14.0,14.0,0.5334625380000944,625.0,607.0,518.0
+C2,India,water_level,LSTM,,0.1139486899128323,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,14.0,14.0,0.3051312590000634,625.0,607.0,518.0
+C2,India,water_level,LSTM,,0.0869598931786828,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,14.0,14.0,0.5387149650000538,625.0,607.0,518.0
+C2,Pakistan,upstream_discharge,LightGBM,,0.4581366343146415,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[80, 80, 80]",,,0.3940845700003592,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,LightGBM,,0.4567277746785125,False,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[80, 80, 80]",,,0.4410525379998944,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,LightGBM,,0.4528083426544627,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[80, 80, 80]",,,0.3924687310000081,6391.0,7238.0,8556.0
+C2,Pakistan,upstream_discharge,LightGBM,,0.4507475546390256,True,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[79, 80, 71]",,,0.4558567260000927,6391.0,7238.0,8556.0
+C3,Pakistan,downstream_discharge,LSTM,,0.4836915341859967,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,12.0,14.0,10.468184389999806,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,LSTM,,0.4750329122791885,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,11.0,14.0,17.827647568999964,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,LSTM,,0.4717238508224784,False,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,12.0,14.0,9.84611167300045,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,LSTM,,0.4682638960501905,True,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,7.0,11.0,13.305333797999992,22063.0,24690.0,30955.0
+C4,Pakistan,water_level,LightGBM,,0.1734541026395973,False,1.0,"{""learning_rate"": 0.05, ""max_depth"": 4, ""num_leaves"": 15}","[76, 80, 80]",,,0.349303503000101,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,LightGBM,,0.1709189040449714,True,2.0,"{""learning_rate"": 0.05, ""max_depth"": 5, ""num_leaves"": 31}","[80, 80, 78]",,,0.3909726319998299,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,LightGBM,,0.1727422304412503,False,3.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""num_leaves"": 15}","[80, 80, 68]",,,0.3398485030002121,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,LightGBM,,0.1718994280360749,False,4.0,"{""learning_rate"": 0.1, ""max_depth"": 5, ""num_leaves"": 31}","[78, 78, 42]",,,0.3319408860002113,6747.0,6469.0,7338.0
+C2,India,water_level,N-BEATS,,0.1159613485385295,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,14.0,14.0,0.1126758240002345,625.0,607.0,518.0
+C2,India,water_level,N-BEATS,,0.1061540243386646,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,11.0,14.0,0.1592835830001604,625.0,607.0,518.0
+C2,India,water_level,N-BEATS,,0.1040432818405339,True,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,12.0,14.0,0.1148293090000152,625.0,607.0,518.0
+C2,India,water_level,N-BEATS,,0.1150297697343316,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,5.0,9.0,0.1296535589999621,625.0,607.0,518.0
+C3,Pakistan,water_level,XGBoost,,0.172636423036658,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 80, 75]",,,1.600310380999872,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,XGBoost,,0.1692479607967415,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[80, 77, 50]",,,1.7083670049996726,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,XGBoost,,0.1727398480793414,False,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[39, 80, 47]",,,1.0107750010001837,6747.0,6469.0,7338.0
+C3,Pakistan,water_level,XGBoost,,0.1691863080825547,True,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[79, 74, 29]",,,1.2071779130001232,6747.0,6469.0,7338.0
+C4,Pakistan,downstream_discharge,N-BEATS,,0.5196602769501758,True,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,7.0,11.0,3.46777016499982,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,N-BEATS,,0.5370487056727815,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,7.0,11.0,5.722735575000115,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,N-BEATS,,0.5387782929637079,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,12.0,14.0,4.393670955999369,22063.0,24690.0,30955.0
+C4,Pakistan,downstream_discharge,N-BEATS,,0.5641582488434806,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,1.0,5.0,2.6405820260006294,22063.0,24690.0,30955.0
+C4,Pakistan,water_level,N-BEATS,,0.1932599461857898,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,12.0,14.0,0.875144187999922,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,N-BEATS,,0.19037918153614,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,12.0,14.0,1.4786821479997343,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,N-BEATS,,0.1900237713036675,True,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,12.0,14.0,0.8995407809998142,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,N-BEATS,,0.1924683408115176,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,8.0,12.0,1.397963279999658,6747.0,6469.0,7338.0
+C2,Pakistan,water_level,LSTM,,0.2630722436580127,False,1.0,"{""learning_rate"": 0.001, ""width"": 24}",,14.0,14.0,1.6600911059999817,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,LSTM,,0.2518776949542434,False,2.0,"{""learning_rate"": 0.001, ""width"": 48}",,12.0,14.0,1.29724757699978,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,LSTM,,0.246335894466046,True,3.0,"{""learning_rate"": 0.003, ""width"": 24}",,13.0,14.0,0.7349754910001138,1338.0,1293.0,1508.0
+C2,Pakistan,water_level,LSTM,,0.2507748936297914,False,4.0,"{""learning_rate"": 0.003, ""width"": 48}",,5.0,9.0,0.8252912510001806,1338.0,1293.0,1508.0
+C4,Pakistan,water_level,XGBoost,,0.1746782867253964,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[80, 80, 80]",,,0.4087343520000104,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,XGBoost,,0.171792695890549,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[79, 78, 77]",,,0.5188482499997917,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,XGBoost,,0.1737965483284749,False,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[80, 80, 67]",,,0.4290067329998237,6747.0,6469.0,7338.0
+C4,Pakistan,water_level,XGBoost,,0.1702768935558577,True,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[80, 29, 59]",,,0.4588564219998261,6747.0,6469.0,7338.0
+C1,Pakistan,upstream_discharge,XGBoost,,0.3165773212773971,False,1.0,"{""eta"": 0.05, ""max_depth"": 3}","[39, 80, 80]",,,2.105998217999968,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,XGBoost,,0.316304767828873,False,2.0,"{""eta"": 0.05, ""max_depth"": 5}","[26, 52, 80]",,,1.8057902509999624,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,XGBoost,,0.3157601409456733,True,3.0,"{""eta"": 0.1, ""max_depth"": 3}","[26, 50, 49]",,,1.638914492999902,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,XGBoost,,0.3158416504045905,False,4.0,"{""eta"": 0.1, ""max_depth"": 5}","[38, 30, 34]",,,1.3626266159999432,30322.0,35069.0,41528.0
+C3,Pakistan,downstream_discharge,N-BEATS,,0.4750279705830086,False,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,8.0,12.0,2.5658498390002933,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,N-BEATS,,0.4710247255845975,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,11.0,14.0,5.879539042999568,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,N-BEATS,,0.4773777970602191,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,5.0,9.0,1.8618094009998456,22063.0,24690.0,30955.0
+C3,Pakistan,downstream_discharge,N-BEATS,,0.470756654728764,True,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,11.0,14.0,4.809212074000243,22063.0,24690.0,30955.0
+C1,Pakistan,upstream_discharge,N-BEATS,,0.3211208390376932,True,1.0,"{""learning_rate"": 0.001, ""width"": 64}",,10.0,14.0,5.926420863000203,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,N-BEATS,,0.3248744482452831,False,2.0,"{""learning_rate"": 0.001, ""width"": 128}",,7.0,11.0,7.460590544999832,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,N-BEATS,,0.3225148081800831,False,3.0,"{""learning_rate"": 0.003, ""width"": 64}",,8.0,12.0,4.473555000000033,30322.0,35069.0,41528.0
+C1,Pakistan,upstream_discharge,N-BEATS,,0.3232895906294186,False,4.0,"{""learning_rate"": 0.003, ""width"": 128}",,10.0,14.0,9.705394320999858,30322.0,35069.0,41528.0

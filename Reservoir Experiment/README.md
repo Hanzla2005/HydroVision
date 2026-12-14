@@ -4,8 +4,7 @@ HydroVision — reservoir water-level and river-discharge forecasting experiment
 
 | Phase | Scope | Status |
 | --- | --- | --- |
-| [Phase 1](Phase%201/README.md) | 21 stations, four configurations, six model families | Completed on 13 December 2026 |
+| [Phase 1](Phase%201/README.md) | 21 stations, four configurations, six model families | Completed 13 December 2026 |
+| [Phase 2](Phase%202/README.md) | 21 stations, four configurations, seven model families, 336 tuning trials | Completed 14 December 2026 |
 
-This folder archives the **21-point December experiment**, including Nowshera. The earlier 20-point research snapshot under [phase_1/reservoir_flow_forecasting](../phase_1/reservoir_flow_forecasting/) remains unchanged.
-
-Subsequent experiments should be recorded in a separate phase directory, rather than overwriting Phase 1 metrics or configurations.
+The earlier 20-point research snapshot under [phase_1/reservoir_flow_forecasting](../phase_1/reservoir_flow_forecasting/) remains unchanged. Phase 1 is preserved. Future experiments use separate phase directories.
