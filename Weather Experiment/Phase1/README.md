@@ -1,4 +1,4 @@
-# Rainfall forecasting: all rivers (Pakistan, India side, Nowshera)
+## Rainfall forecasting: all rivers (Pakistan, India side, Nowshera)
 
 Completed: 15 December 2026
 
@@ -18,10 +18,10 @@ Stations by river: Chenab 4, Indus 7, Jhelum 2, Ravi 2, Sutlej 2, India-side dam
 1. Baselines: Same as today, Seasonal average. 
 2. Deep learning: LSTM, Attention, GRU.
 
-# Metrices
+## Metrices
 Five metrics: RMSE, MAE, NSE, Correlation, Bias %.
 
-# Training Setup
+## Training Setup
 Training setup (the same for all three deep learning models, following the paper's GRU method): last 7 days as input, 64 recurrent units, dropout 0.3, a 32-unit dense layer, Adam at 0.001, batch size 256, up to 30 epochs with early stopping (patience 3), single seed (42). Inputs are temperature, humidity, rain and two time-of-year signals (plus upstream rain and temperature in C3). Scaling is learned from training days only. The target is the rain amount in mm, not rain/no-rain.
 
 ## Results
