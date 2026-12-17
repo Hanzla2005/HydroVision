@@ -1,0 +1,65 @@
+configuration,country,parameter,model,train_used,validation_origins,test_origins,status,selected_parameters,validation_scaled_MAE,seconds
+C2,Pakistan,downstream_discharge,LSTM,5616,5997,7410,completed,"{'learning_rate': 0.003, 'width': 48}",0.4983965645086231,15.157041252999989
+C1,Pakistan,water_level,LightGBM,6747,6469,7338,completed,"{'learning_rate': 0.1, 'max_depth': 5, 'num_leaves': 31}",0.1685797525323268,1.4971921689998453
+C1,Pakistan,water_level,LSTM,6747,6469,7338,completed,"{'learning_rate': 0.003, 'width': 48}",0.19720776610057789,17.160653711000123
+C4,Pakistan,upstream_discharge,LSTM,30322,35069,41528,completed,"{'learning_rate': 0.003, 'width': 24}",0.3663290075481741,35.28732853299971
+C2,Pakistan,water_level,N-BEATS,1338,1293,1508,completed,"{'learning_rate': 0.003, 'width': 64}",0.3032500511980027,0.9119815039998684
+C1,Pakistan,downstream_discharge,LightGBM,22063,24690,30955,completed,"{'learning_rate': 0.1, 'max_depth': 5, 'num_leaves': 31}",0.4639563604038604,5.865792220999992
+C4,India,water_level,N-BEATS,3073,2740,2045,completed,"{'learning_rate': 0.003, 'width': 128}",0.10011064962130532,2.367791229999966
+C2,Pakistan,downstream_discharge,XGBoost,5616,5997,7410,completed,"{'eta': 0.1, 'max_depth': 3}",0.48030732155519057,2.227294256999812
+C2,India,water_level,XGBoost,625,607,518,completed,"{'eta': 0.1, 'max_depth': 3}",0.08121719804210939,0.5405062929999076
+C3,Pakistan,water_level,LightGBM,6747,6469,7338,completed,"{'learning_rate': 0.05, 'max_depth': 5, 'num_leaves': 31}",0.16852361641822475,3.282659540000168
+C1,Pakistan,upstream_discharge,LightGBM,30322,35069,41528,completed,"{'learning_rate': 0.1, 'max_depth': 5, 'num_leaves': 31}",0.30858562101410103,5.826899544999833
+C4,India,water_level,LightGBM,3073,2740,2045,completed,"{'learning_rate': 0.1, 'max_depth': 5, 'num_leaves': 31}",0.07149761289758841,0.8016403890001129
+C1,India,water_level,N-BEATS,3073,2740,2045,completed,"{'learning_rate': 0.003, 'width': 64}",0.11250671369255993,2.2533156980002786
+C2,Pakistan,downstream_discharge,LightGBM,5616,5997,7410,completed,"{'learning_rate': 0.1, 'max_depth': 4, 'num_leaves': 15}",0.4772546289622955,1.4604968480002753
+C1,Pakistan,downstream_discharge,N-BEATS,22063,24690,30955,completed,"{'learning_rate': 0.003, 'width': 128}",0.470756654728764,21.755091429999993
+C3,Pakistan,water_level,LSTM,6747,6469,7338,completed,"{'learning_rate': 0.003, 'width': 48}",0.18981136434682436,18.973071150000123
+C4,Pakistan,upstream_discharge,LightGBM,30322,35069,41528,completed,"{'learning_rate': 0.05, 'max_depth': 4, 'num_leaves': 15}",0.34592995076535193,2.6838340320000498
+C1,India,water_level,LightGBM,3073,2740,2045,completed,"{'learning_rate': 0.1, 'max_depth': 4, 'num_leaves': 15}",0.07120007507773891,0.9040637289999722
+C3,Pakistan,downstream_discharge,LightGBM,22063,24690,30955,completed,"{'learning_rate': 0.1, 'max_depth': 4, 'num_leaves': 15}",0.45961103690195565,11.228670549000526
+C2,Pakistan,upstream_discharge,XGBoost,6391,7238,8556,completed,"{'eta': 0.1, 'max_depth': 5}",0.4559169280982907,2.3578282529997523
+C4,Pakistan,upstream_discharge,N-BEATS,30322,35069,41528,completed,"{'learning_rate': 0.001, 'width': 64}",0.35080065324245124,21.25914328699946
+C1,India,water_level,XGBoost,3073,2740,2045,completed,"{'eta': 0.1, 'max_depth': 3}",0.07158850245787589,1.1846725149998747
+C4,Pakistan,downstream_discharge,LSTM,22063,24690,30955,completed,"{'learning_rate': 0.001, 'width': 24}",0.5522535536725731,27.6110242069999
+C2,Pakistan,downstream_discharge,N-BEATS,5616,5997,7410,completed,"{'learning_rate': 0.003, 'width': 128}",0.4841800938066001,4.29563195999981
+C2,India,water_level,LightGBM,625,607,518,completed,"{'learning_rate': 0.05, 'max_depth': 4, 'num_leaves': 15}",0.07907921217108187,0.31153202999985297
+C3,India,water_level,LightGBM,3073,2740,2045,completed,"{'learning_rate': 0.1, 'max_depth': 4, 'num_leaves': 15}",0.07146611740268267,1.363528537000093
+C2,Pakistan,upstream_discharge,LSTM,6391,7238,8556,completed,"{'learning_rate': 0.003, 'width': 48}",0.4687358140960636,18.656038497999816
+C4,Pakistan,downstream_discharge,XGBoost,22063,24690,30955,completed,"{'eta': 0.1, 'max_depth': 3}",0.5356166023886184,2.9381238290006877
+C3,Pakistan,upstream_discharge,XGBoost,30322,35069,41528,completed,"{'eta': 0.05, 'max_depth': 5}",0.31343469633332455,27.426943498000583
+C3,Pakistan,downstream_discharge,XGBoost,22063,24690,30955,completed,"{'eta': 0.1, 'max_depth': 3}",0.4660555123425651,15.80290684099964
+C4,Pakistan,downstream_discharge,LightGBM,22063,24690,30955,completed,"{'learning_rate': 0.1, 'max_depth': 5, 'num_leaves': 31}",0.5239572193958435,2.6602211750005154
+C3,Pakistan,water_level,N-BEATS,6747,6469,7338,completed,"{'learning_rate': 0.003, 'width': 128}",0.18406960774352701,5.7334490369999
+C2,Pakistan,water_level,LightGBM,1338,1293,1508,completed,"{'learning_rate': 0.1, 'max_depth': 5, 'num_leaves': 31}",0.22438674386607046,0.458734671000002
+C3,Pakistan,upstream_discharge,LSTM,30322,35069,41528,completed,"{'learning_rate': 0.003, 'width': 48}",0.3229017949451193,82.45806002300014
+C4,Pakistan,upstream_discharge,XGBoost,30322,35069,41528,completed,"{'eta': 0.1, 'max_depth': 3}",0.3541614983182231,3.1448911090001275
+C4,India,water_level,XGBoost,3073,2740,2045,completed,"{'eta': 0.1, 'max_depth': 3}",0.07256147144833515,1.1826413499998125
+C1,India,water_level,LSTM,3073,2740,2045,completed,"{'learning_rate': 0.003, 'width': 48}",0.11490576556790126,8.339299012000083
+C2,Pakistan,water_level,XGBoost,1338,1293,1508,completed,"{'eta': 0.05, 'max_depth': 5}",0.22785433102689193,0.5831231160000243
+C4,India,water_level,LSTM,3073,2740,2045,completed,"{'learning_rate': 0.001, 'width': 48}",0.11614205505940811,8.79917832000001
+C1,Pakistan,upstream_discharge,LSTM,30322,35069,41528,completed,"{'learning_rate': 0.003, 'width': 48}",0.3268615671948535,59.37196580999989
+C1,Pakistan,water_level,XGBoost,6747,6469,7338,completed,"{'eta': 0.1, 'max_depth': 5}",0.16875947545458836,1.7778587019997758
+C3,India,water_level,N-BEATS,3073,2740,2045,completed,"{'learning_rate': 0.003, 'width': 64}",0.11250671369255993,1.8428745050000543
+C3,Pakistan,upstream_discharge,LightGBM,30322,35069,41528,completed,"{'learning_rate': 0.1, 'max_depth': 5, 'num_leaves': 31}",0.30938706996228205,13.922316457000306
+C3,India,water_level,LSTM,3073,2740,2045,completed,"{'learning_rate': 0.003, 'width': 24}",0.11499996985065375,7.627243791000183
+C2,Pakistan,upstream_discharge,N-BEATS,6391,7238,8556,completed,"{'learning_rate': 0.001, 'width': 128}",0.4644125759692131,5.419051985000351
+C4,Pakistan,water_level,LSTM,6747,6469,7338,completed,"{'learning_rate': 0.003, 'width': 48}",0.19997071718619938,18.19417909999993
+C3,India,water_level,XGBoost,3073,2740,2045,completed,"{'eta': 0.1, 'max_depth': 3}",0.07127479831436406,2.8559133480002856
+C1,Pakistan,downstream_discharge,LSTM,22063,24690,30955,completed,"{'learning_rate': 0.003, 'width': 48}",0.4824259776807527,45.28729553800031
+C1,Pakistan,downstream_discharge,XGBoost,22063,24690,30955,completed,"{'eta': 0.1, 'max_depth': 3}",0.4679826545101021,7.707879904000038
+C1,Pakistan,water_level,N-BEATS,6747,6469,7338,completed,"{'learning_rate': 0.003, 'width': 128}",0.18406960774352701,5.067915500000254
+C3,Pakistan,upstream_discharge,N-BEATS,30322,35069,41528,completed,"{'learning_rate': 0.001, 'width': 64}",0.32112083903769323,27.65749170500021
+C2,India,water_level,LSTM,625,607,518,completed,"{'learning_rate': 0.003, 'width': 48}",0.08695989317868287,2.498256283000046
+C2,Pakistan,upstream_discharge,LightGBM,6391,7238,8556,completed,"{'learning_rate': 0.1, 'max_depth': 5, 'num_leaves': 31}",0.45074755463902566,1.8305999210001573
+C3,Pakistan,downstream_discharge,LSTM,22063,24690,30955,completed,"{'learning_rate': 0.003, 'width': 48}",0.46826389605019053,51.95421519499996
+C4,Pakistan,water_level,LightGBM,6747,6469,7338,completed,"{'learning_rate': 0.05, 'max_depth': 5, 'num_leaves': 31}",0.17091890404497145,1.4937814509999043
+C2,India,water_level,N-BEATS,625,607,518,completed,"{'learning_rate': 0.003, 'width': 64}",0.10404328184053396,0.5322626259999197
+C3,Pakistan,water_level,XGBoost,6747,6469,7338,completed,"{'eta': 0.1, 'max_depth': 5}",0.16918630808255478,5.8498266470001
+C4,Pakistan,downstream_discharge,N-BEATS,22063,24690,30955,completed,"{'learning_rate': 0.001, 'width': 64}",0.5196602769501758,16.381275407999965
+C4,Pakistan,water_level,N-BEATS,6747,6469,7338,completed,"{'learning_rate': 0.003, 'width': 64}",0.19002377130366752,4.684009478999997
+C2,Pakistan,water_level,LSTM,1338,1293,1508,completed,"{'learning_rate': 0.003, 'width': 24}",0.24633589446604606,4.549421408999933
+C4,Pakistan,water_level,XGBoost,6747,6469,7338,completed,"{'eta': 0.1, 'max_depth': 5}",0.17027689355585773,1.8892138559999694
+C1,Pakistan,upstream_discharge,XGBoost,30322,35069,41528,completed,"{'eta': 0.1, 'max_depth': 3}",0.31576014094567334,7.325537041000189
+C3,Pakistan,downstream_discharge,N-BEATS,22063,24690,30955,completed,"{'learning_rate': 0.003, 'width': 128}",0.470756654728764,15.272975967000093
+C1,Pakistan,upstream_discharge,N-BEATS,30322,35069,41528,completed,"{'learning_rate': 0.001, 'width': 64}",0.32112083903769323,27.807915442000194

@@ -1,0 +1,3 @@
+# Optional PyTorch FloodUNet training dependencies (ml/train.py)
+-r ../backend/requirements.txt
+torch>=2.5.0

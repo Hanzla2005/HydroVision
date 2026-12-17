@@ -1,0 +1,37 @@
+# Local virtual environments & build caches
+.venv/
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local secrets & IDE files
+.env
+.env.local
+backend/.env
+frontend/.env
+frontend/.env.local
+.DS_Store
+.vscode/
+.idea/
+
+# Raw historical Excel files (pre-indexed in backend/storage/historical_hydro.db)
+data/historical/
+
+# Legacy synthetic sample GeoTIFFs & legacy ML artifacts (unused by HydroVision)
+data/samples/
+ml/artifacts/
+
+# Local runtime SQLite & temporary uploads
+backend/storage/uploads/
+backend/storage/outputs/
+backend/storage/floodlens.db
+backend/storage/historical_hydro.db-wal
+backend/storage/historical_hydro.db-shm
+
+# Tests & local scripts
+backend/tests/
+start.sh
