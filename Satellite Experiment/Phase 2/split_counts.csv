@@ -1,0 +1,13 @@
+id,sensor,ntrain,nval,ntest
+bhakra,S1,109,21,18
+bhakra,S2,188,46,62
+chashma,S1,178,30,90
+chashma,S2,203,33,146
+mangla,S1,183,30,77
+mangla,S2,194,44,120
+pong,S1,219,39,29
+pong,S2,67,19,15
+ranjit_sagar,S1,118,23,54
+ranjit_sagar,S2,66,28,54
+tarbela,S1,185,30,76
+tarbela,S2,104,30,110
