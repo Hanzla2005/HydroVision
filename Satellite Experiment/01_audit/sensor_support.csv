@@ -1,0 +1,13 @@
+id,sensor,candidates,saved,labelled,roi90
+bhakra,S1,569,270,148,148
+bhakra,S2,1272,656,309,302
+chashma,S1,300,300,298,298
+chashma,S2,1311,400,392,391
+mangla,S1,296,294,290,290
+mangla,S2,625,376,368,367
+pong,S1,578,568,287,287
+pong,S2,1135,286,107,105
+ranjit_sagar,S1,298,298,195,195
+ranjit_sagar,S2,628,277,156,154
+tarbela,S1,595,294,291,291
+tarbela,S2,1351,257,251,250

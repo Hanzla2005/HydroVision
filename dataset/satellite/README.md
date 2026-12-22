@@ -1,6 +1,22 @@
 # Satellite Remote Sensing Dataset for Reservoir Water Level Estimation
 
-## Overview
+## Acquisition-level imagery for Phases 2 through 4
+
+[Original Earth Engine downloader](scripts/hydrovision_acquisition_images_roi.py) ? [Experiment records](../../Satellite%20Experiment/)
+
+Run from the repository root with an authorized Google Earth Engine project. Replace YOUR_PROJECT_ID with your project ID. The short test restricts acquisition to November 2022. Give the full run a separate output directory.
+
+```bash
+python -m pip install -r dataset/satellite/requirements.txt
+python dataset/satellite/scripts/hydrovision_acquisition_images_roi.py --project YOUR_PROJECT_ID --test --sites Chashma --sensors S1 --output satellite-test
+python dataset/satellite/scripts/hydrovision_acquisition_images_roi.py --project YOUR_PROJECT_ID --start 2014-10-01 --end 2026-01-01 --scale 30 --minimum-coverage 0.90 --roi-buffer-metres 1500 --output "Datasets/Satellite Dataset/Expanded_Satellite_Images_30m_ROI"
+```
+
+The end date is exclusive. The study used S1 and S2 separately at six reservoirs. Each accepted acquisition has a visualization, a processed water image, a validity mask and metadata. The exported grid is 30 metres per pixel. Coverage is evaluated over the square and water masks use a buffered HydroLAKES region. Check candidate_manifest.json and quality_log.csv for acquisition and coverage details. The original inventory was approximately 12.27 GB. Current source availability can change the output. Keep generated imagery local.
+
+Original downloader SHA-256: `a4a8106175ba069bf1d23dbd4ea72f364be44a805c50b76559343ddccefda718`
+
+## Monthly study overview
 This directory contains monthly Sentinel-1 radar and Sentinel-2 optical imagery extraction workflows and numerical satellite observations for six reservoirs. Reservoir measurements are maintained separately in the companion reservoir dataset.
 
 ## Study area
@@ -26,7 +42,7 @@ Storage reservoirs were selected because water extent and shoreline variation pr
 - [Federal Flood Commission](https://ffc.gov.pk/) and [Central Water Commission](https://cwc.gov.in/): observed reservoir levels from the companion reservoir dataset.
 
 ## Temporal and spatial processing
-S1: October 2014–December 2025 (135 months/site). S2: July 2015–December 2025 (126 months/site). Each sensor is independently composited using the pixelwise monthly median. Monthly aggregation reduces extraction cost and some transient noise; sensors are not necessarily acquired on the same day. The reference polygon bounding box is expanded to a square with 4 km added to its longest dimension. Each site uses a fixed UTM grid (zone 43N), cached in grid.json. The default image is 256 x 256 pixels; effective ground sampling is square side length / 256, varies by reservoir, and is not native Sentinel resolution. Numerical reductions use 30 m scale within the reference polygon, not the full image square.
+S1: October 2014?December 2025 (135 months/site). S2: July 2015?December 2025 (126 months/site). Each sensor is independently composited using the pixelwise monthly median. Monthly aggregation reduces extraction cost and some transient noise; sensors are not necessarily acquired on the same day. The reference polygon bounding box is expanded to a square with 4 km added to its longest dimension. Each site uses a fixed UTM grid (zone 43N), cached in grid.json. The default image is 256 x 256 pixels; effective ground sampling is square side length / 256, varies by reservoir, and is not native Sentinel resolution. Numerical reductions use 30 m scale within the reference polygon, not the full image square.
 
 ## Image resolution and computational trade-offs
 Sentinel-1 IW GRD has nominal 10 m pixel spacing for the high-resolution product; pixel spacing is not equivalent to independent spatial resolving power. Sentinel-2 RGB and NIR bands have 10 m sampling and SWIR B11 has 20 m sampling. Exported PNG dimensions are 256 x 256, not a fixed 10 m ground resolution. For a square footprint of width L metres, exported ground sampling is L/256 metres per pixel. For example, a hypothetical 25.6 km footprint yields 100 m/pixel. Actual site-specific values depend on the cached grid metadata.
@@ -41,10 +57,10 @@ Each accepted observation produces an 8-bit RGB visualization, a threshold-deriv
 |---|---|---|
 | S1 VV | Area-weighted mean VV (dB) | Smooth water often produces low co-polarized return |
 | S1 VH | Area-weighted mean VH (dB) | Complementary cross-polarized scattering |
-| S1 water area | Area with VV < -15 dB (km²) | Proxy for reservoir extent |
+| S1 water area | Area with VV < -15 dB (km?) | Proxy for reservoir extent |
 | S2 NDWI | (B3-B8)/(B3+B8), area-weighted mean | Green/NIR water contrast |
 | S2 MNDWI | (B3-B11)/(B3+B11), area-weighted mean | Green/SWIR water contrast |
-| S2 water area | Area with MNDWI > 0 (km²) | Optical extent proxy |
+| S2 water area | Area with MNDWI > 0 (km?) | Optical extent proxy |
 
 Ratios are dimensionless; zero denominators are masked. Means use valid pixel area as denominator. Water area is not extrapolated to missing pixels. At least 90% of the reference polygon must be valid for indices; rejected values remain missing. Image and index acceptance differ because their footprints, bands and grids differ. S1 imagery requires VV only whereas indices require VV and VH. See [indices](indices/README.md).
 

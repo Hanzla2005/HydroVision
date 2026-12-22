@@ -1,0 +1,2 @@
+# Phase 4 | Frozen extension
+Replay Phase 3 newer-pass rule at 3, 7 and 21 days, both discharge settings, gauge ages 0/1/3/7/14/21 only. Require seven-day prediction parity. Compare against gauge and a validation-weighted timing/quality blend on newer dates. Equal-site MAE, simultaneous bands by lead and flow over delays and both controls. Descriptive training-level lower and upper deciles. Simulate outages anchored every 28 days, using all six snapshots of the same last reading. Historical replay only. No tuning on test scores.

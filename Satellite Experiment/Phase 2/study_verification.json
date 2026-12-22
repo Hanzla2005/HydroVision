@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "reference_rows": 243832,
+  "paired_rows": 42078,
+  "level_latency_rows": 58536,
+  "checks": [
+    "target equality",
+    "fold dates",
+    "P0 support by station lead and fold",
+    "nonnegative flow",
+    "validation-based hydrological selection",
+    "routing and fallback",
+    "latency common samples"
+  ]
+}
