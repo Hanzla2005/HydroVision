@@ -1,8 +1,10 @@
-# Satellite data extraction
-From dataset/satellite, install dependencies: `python -m pip install -r requirements.txt`. Set your authorized Earth Engine project (`$env:EE_PROJECT = "your-project-id"` in PowerShell; `export EE_PROJECT=your-project-id` in Bash).
+# Fetch Sentinel observations
 
-```sh
-python scripts/extract_satellite_imagery.py --output satellite_imagery --size 256 --workers 6
-python scripts/extract_satellite_indices.py --images-root satellite_imagery --output satellite_indices --workers 6
-```
-Both extraction scripts accept --test (November 2022); use separate output directories for tests. Indices require the imagery grid.json files. Imagery uses direct NPY downloads, not batch exports. Index checkpoints and accepted image metadata support resumption; quality_log.csv appends on reruns, so deduplicate by site/sensor/month before counting. The optional --cancel-all flag cancels READY/RUNNING Earth Engine tasks; do not use it for routine extraction. Extraction outputs retain original filenames. Rerunning extraction may change coverage as source archives evolve. The indices script requires the default 256-pixel imagery grid.
+Use [hydrovision_acquisition_images_roi.py](hydrovision_acquisition_images_roi.py) for the six-reservoir study. See [setup and full commands](../README.md) for dependencies and the exact output path. Earth Engine authorization is required.
+
+- Use `--plan` to list candidate counts before downloading images.
+- Use `--test` in a separate output directory for November 2022.
+- Use `--sites Chashma` or `--sensors S1` to limit a run. Omit both options for the complete study.
+- Keep the 30 m scale, 1,500 m buffer and 90% square coverage threshold for comparison with the study. The end date is exclusive.
+
+The script groups source scenes into acquisitions, downloads tiles and writes the candidate manifest, grid definitions, quality log and accepted image sets locally. Check the [recorded log](../imagery/quality_log.csv) when comparing runs.
