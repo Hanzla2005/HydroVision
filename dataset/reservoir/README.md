@@ -7,9 +7,9 @@ This HydroVision dataset supports hydrological monitoring and flood forecasting 
 | Country | Official source | Period | Frequency | Points |
 |---|---|---|---|---:|
 | Pakistan | [Federal Flood Commission (FFC)](https://ffc.gov.pk/) | 1982–2025 | Daily | 18 |
-| India | [Central Water Commission (CWC)](https://cwc.gov.in/) | 2001–2022 | Daily | 3 |
+| India | [Central Water Commission (CWC)](https://cwc.gov.in/) | 2001–2025 | Daily | 3 |
 
-Pakistan data was obtained through an official request to the government department. Indian reservoir observations are sourced from CWC. These sources were selected for their authority, historical coverage and relevance to the project.
+Pakistan data was obtained through an official request to the government department. The India series combines CWC observations, station CSVs and weekly records. Daily coverage includes estimates. These sources were selected for their authority, historical coverage and relevance to the project.
 
 ## Parameters
 
@@ -22,7 +22,7 @@ Pakistan data was obtained through an official request to the government departm
 | Reservoir level | Feet (ft) | Metres (m) |
 | Maximum reservoir level | Feet (ft) | Metres (m) |
 
-Reservoir level parameters apply to the six reservoir storage points. The remaining 15 points provide river discharge observations. Each monitoring location has a separate Excel worksheet.
+Reservoir level parameters apply to the six reservoir storage points. The remaining 15 points provide river discharge observations. Pakistan uses one worksheet per location. India uses one CSV keyed by date and reservoir.
 
 ## Monitoring locations
 
@@ -56,10 +56,44 @@ Pakistani coordinates are project-selected Google Maps coordinates; Indian coord
 
 - Revised Pakistan dataset: `Pakistan_FFC_18_Points.xlsx` (18 worksheets; combined workbook prepared, binary upload pending).
 - Previous Pakistan dataset: `Pakistan_FFC_17_Points.xlsx` (retained for reproducibility of Phase I experiments).
-- India CWC workbook: 3 reservoirs, unchanged.
+- [India daily reservoir levels, 2001–2025](India_3_Reservoirs_Final_2001_2025.csv) for Bhakra, Pong and Thein.
+- [Original India CWC workbook, 2001–2022](https://github.com/Hanzla2005/HydroVision/blob/fca1e92a797305cc48a42faea7ce2adeaf19407e/dataset/reservoir/India_CWC_3_Reservoirs.xlsx) for reproducing earlier experiments.
 - Existing combined dataset documentation PDF describes the previous 20-location release.
 
-The workbooks contain organized source observations, not a model-ready preprocessed dataset.
+## India daily reservoir levels
+
+The CSV contains 27,393 rows from 1 January 2001 through 31 December 2025, with 9,131 dates per reservoir. All elevations are in metres. Use `Reconstructed_m` for a continuous historical series. For observed validation targets, filter to `Use_for_validation = True` and use `Reported_m` (23,640 rows).
+
+### Reading sources and methods
+
+The primary inputs are CWC Excel records through 2022 and station CSVs from 2023 onwards. Station levels in feet were multiplied by 0.3048. Weekly Excel readings fill missing source values. A daily row can therefore contain a weekly observation or an estimate.
+
+| Status | Rows | How the final level was obtained |
+|---|---:|---|
+| Reported | 23,647 | The source reading was retained. Seven rows with weekly conflicts are excluded from validation. |
+| Interpolated | 3,723 | Shape-preserving cubic interpolation (PCHIP) filled gaps between readings. |
+| Flagged replacement | 8 | PCHIP replaced a suspected spike. The original value remains available for review. |
+| Extrapolated | 15 | The slope of the final two readings was extended over 27–31 December 2025 for each reservoir. |
+
+### Column guide
+
+| Columns | Meaning |
+|---|---|
+| `Date`, `Reservoir` | Unique daily key in YYYY-MM-DD format and station name. |
+| `Reported_m`, `Reconstructed_m` | Source level, blank if missing, and complete daily level after reconstruction. |
+| `Status`, `Method` | Reading category above and calculation used. |
+| `Reading_source` | CWC Excel, CSV daily, CSV weekly, Weekly Excel or Missing. |
+| `Gap_days` | Total length of the consecutive missing or flagged interval, repeated on every day of that interval. Zero for retained readings. |
+| `Last_reported_m`, `Age_days` | Most recent accepted source level and days since that reading. |
+| `Next_reading_days` | Days until the next accepted reading. Zero on retained readings and blank beyond the final observation. |
+| `Flagged_CWC` | Marks a suspected spike that was replaced. |
+| `FRL_reference_m` | Full Reservoir Level reference for the station. |
+| `Weekly_reference_m`, `Weekly_conflict_gt_0_5m` | Weekly comparison level and whether the absolute difference from the source reading exceeds 0.5 m. |
+| `Use_for_validation` | True for retained source readings without a weekly conflict. |
+
+For example, Thein has a three-day gap on 15–17 September 2013. Each row has `Gap_days = 3`. Over those days, `Age_days` rises from 1 to 3 and `Next_reading_days` falls from 3 to 1.
+
+**Forecasting caution** — PCHIP uses later observations. Split by time before filling gaps and build predictors only from information available at the forecast date. Exclude future-dependent fields such as `Next_reading_days` and total gap length from live predictors.
 
 ### Nowshera addition
 
