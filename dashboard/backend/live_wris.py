@@ -2,14 +2,20 @@
 
 from __future__ import annotations
 
+import io
 import logging
 import math
+import ssl
+import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from typing import Any, Iterable
 
 logger = logging.getLogger(__name__)
 IST = timezone(timedelta(hours=5, minutes=30))
-# CWC reservoir ID -> basin station ID and exact wrislib lookup name.
+CWC_WEEKLY_BULLETIN_URL = (
+    "https://github.com/iamsaswata/wrislib/releases/download/data-latest/cwc_weekly_bulletins.parquet"
+)
+# CWC reservoir ID -> basin station ID and exact lookup name.
 RESERVOIRS = {
     "D00993": ("gobind_sagar_bhakra", "Gobind Sagar"),
     "D00579": ("pong", "Pong Dam"),
@@ -27,16 +33,27 @@ def _number(value: Any) -> float | None:
 
 
 def _fetch_rows(start: date, end: date) -> list[dict[str, Any]]:
-    # Import on demand so unavailable WRIS dependencies cannot stop the PMD feed.
-    import wrislib as wris
+    # Read only the required CWC weekly bulletin columns via pyarrow to avoid pulling geopandas/pyogrio/pandas into Vercel Lambdas.
+    import pyarrow.parquet as pq
 
-    wris.configure(timeout=12, max_retries=0, progress=False)
-    # These names share one weekly bulletin. Cache the combined snapshot in LiveFFDService.
-    frame = wris.reservoir(
-        [name for _, name in RESERVOIRS.values()],
-        start=start.isoformat(), end=end.isoformat(), freq="weekly", cache=False,
+    req = urllib.request.Request(
+        CWC_WEEKLY_BULLETIN_URL,
+        headers={
+            "User-Agent": "HydroVision/2.0 (Indus Basin Hydrological Research Platform)",
+        },
     )
-    return frame.to_dict(orient="records")
+    ctx = ssl.create_default_context()
+    with urllib.request.urlopen(req, timeout=12, context=ctx) as resp:
+        if resp.status != 200:
+            raise RuntimeError(f"CWC weekly bulletin returned HTTP {resp.status}")
+        raw = resp.read()
+
+    table = pq.read_table(
+        io.BytesIO(raw),
+        columns=["reservoir_id", "date", "level_m", "storage_bcm", "storage_pct", "frl_m"],
+        filters=[("reservoir_id", "in", list(RESERVOIRS.keys()))],
+    )
+    return table.to_pylist()
 
 
 def _normalize(rows: Iterable[dict[str, Any]], start: date, end: date) -> dict[str, list[dict[str, Any]]]:
