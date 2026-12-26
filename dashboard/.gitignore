@@ -40,3 +40,6 @@ ml/artifacts/
 .DS_Store
 .vscode/
 .idea/
+
+# Rolling PMD station records
+backend/storage/ffd_*.csv*

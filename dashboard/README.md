@@ -18,8 +18,10 @@ HydroVision is a full-stack hydrological monitoring, river connectivity visualiz
 
 ### 2. Official PMD / FFD Flood Limits & Verified Basin Connectivity
 - **Exact official PMD / FFD / NDMA discharge limits** (`Normal`, `Low`, `Medium`, `High`, `Very High`, `Exceptionally High` in cusecs) for all 18 Pakistan FFC stations, displayed right inside each station inspector card.
-- **Unambiguous India CWC classification:** Level-only Indian reservoirs are explicitly displayed as **`Level Only (CWC)`** (metres vs. Full Reservoir Level) rather than fabricated discharge flood tiers.
-- **Live Pakistan PMD FFD river telemetry (`/api/live/pakistan`):** Fetches real-time official readings from PMD Flood Forecasting Division (`https://ffd.pmd.gov.pk/home/river-status`) strictly for our **18 Pakistan stations** (discharge in cusecs, trend, official flood status, and Tarbela/Mangla reservoir levels in feet), with one-click switching between **Live PMD FFD** and the **1982–2025 Historical Archive**.
+- **Indian reservoir monitoring** uses `wrislib.reservoir` for Gobind Sagar (Bhakra), Pong Dam and Thein Dam (Ranjit Sagar). The dashboard and map show the latest dated CWC weekly bulletin from the past 45 days, with storage in billion cubic metres (BCM), percent of live capacity and water level in metres. PMD flood counts cover Pakistan only. The 2001–2022 archive stays separate.
+- **Reading freshness** is shown per dam. After one week readings are marked as older. If a refresh fails, the last available bulletin for that station is marked cached and expires outside the 45-day window.
+- **Live Pakistan readings** combine PMD’s [river status feed](https://ffd.pmd.gov.pk/home/river-status) with the 18 station pages. Each station shows its own PKT reading time, available flows in cusecs, and reservoir level where reported. The daily table and the latest observation can differ on the same date.
+- **Daily flow trends** show 7, 14 or 30 calendar days ending on the last published table date. The chart leaves missing dates blank and preserves reported zeroes. Daily changes compare consecutive calendar days. The PMD trend indicator comes from the current reading.
 - **Verified PMD Flood Bulletin-B + India CWC topology:** Interactive river map (`/map`) and basin confluence schematic (`/network`) displaying strictly the **21 monitoring stations** connected by 20 hydrologically verified river routing edges and 4 confluence junctions (`Attock`, `Harike`, `Ahmadpur Sial`, `Mithankot`).
 
 ### 3. Real `Hanzla2005/HydroVision` Research Experiments (`/experiments`)
@@ -48,6 +50,8 @@ All metrics, charts, hyperparameters, and reports are parsed live from CSV/Markd
 │   ├── main.py                  # FastAPI entrypoint (lifespan historical DB check + CORS)
 │   ├── config.py                # Local & Vercel Fluid Compute path settings
 │   ├── basin_network.py         # 21 stations, official PMD/FFD flood limits & 20 river routing edges
+│   ├── ffd_stations.py          # Station page parser and rolling CSV files
+│   ├── live_wris.py             # CWC weekly storage and level readings via wrislib
 │   ├── live_ffd.py              # Live PMD FFD telemetry fetcher (strictly mapped to 18 Pakistan stations)
 │   ├── historical_store.py      # Excel -> SQLite ingestion & snapshot/timeseries/export queries
 │   ├── experiments_service.py   # Live parser for Experiments 1, 2, and 3 artifacts
@@ -73,6 +77,14 @@ All metrics, charts, hyperparameters, and reports are parsed live from CSV/Markd
 ```
 
 ---
+
+## PMD daily records
+
+In Live Monitoring, select a station in Daily flow trends or click a row in Live Pakistan. Expand Daily readings for exact dates, flow values and any available level and storage measurements. The map’s Daily flow trends action opens the same station view. Archive Charts continues to use the historical workbooks.
+
+The dashboard requests a quick summary while station pages load. The API caches the completed snapshot for five minutes. Refresh Live requests a fresh snapshot. Each full fetch writes the station facts to `ffd_live.csv` and merges the daily tables into `ffd_history.csv` by station and date. Both files are downloadable above the Live Pakistan table. The API includes up to 90 recent records per station and flags saved tables when the source is unavailable.
+
+Files accumulate on demand under `FLOODLENS_STORAGE_DIR` (locally `backend/storage`). Vercel uses temporary per-instance storage. For continuous history beyond PMD’s rolling tables, use a persistent storage directory on a single server and run regular full fetches. The 1982–2025 archive is kept separate.
 
 ## Local Development
 
@@ -120,7 +132,9 @@ npm run build --prefix frontend
 | Method | Endpoint | Description |
 |---|---|---|
 | `GET` | `/api/health` | Service status, station counts, hydro/weather row counts, and date coverage |
-| `GET` | `/api/live/pakistan` | Live PMD FFD Pakistan readings for all 18 Pakistan stations (plus 3 India CWC placeholders, 21 total) |
+| `GET` | `/api/live/pakistan` | Combined live snapshot with 18 PMD stations and 3 CWC reservoirs including dated weekly records |
+| `GET` | `/api/live/pakistan/export?dataset=live` | Download latest PMD station page observations |
+| `GET` | `/api/live/pakistan/export?dataset=history` | Download accumulated PMD daily records |
 | `GET` | `/api/network` | 21 stations, official PMD/FFD limits, and 20 river routing segments |
 | `GET` | `/api/network/trace/{station_id}` | Full upstream contributors and downstream impact chain |
 | `GET` | `/api/historical/summary` | Dataset spans, row totals, and notable historical flood dates |

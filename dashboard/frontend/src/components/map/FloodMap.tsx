@@ -1197,7 +1197,7 @@ export function FloodMap({
             <div className="flex items-center justify-between">
               <span className="flex items-center gap-1.5 text-foreground font-medium">
                 <span className="inline-block h-2.5 w-2.5 rotate-45 bg-violet-600" />
-                India CWC Level Only ({ns.india_points})
+                India CWC reservoirs ({ns.india_points})
               </span>
               <span className="font-mono text-[9.5px]">m (no cs)</span>
             </div>
@@ -1215,7 +1215,7 @@ export function FloodMap({
               {snapshot.mode === "live" ? (
                 <span className="flex items-center gap-1.5 text-emerald-400 font-semibold truncate">
                   <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-400 animate-pulse" />
-                  LIVE · {snapshot.updated_pkt || snapshot.date}
+                  PMD · {snapshot.updated_pkt || snapshot.date}
                 </span>
               ) : (
                 <>
@@ -1261,7 +1261,7 @@ export function FloodMap({
                     className="inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-bold text-white"
                     style={{ backgroundColor: activeSnap.flood_status_color }}
                   >
-                    {activeSnap.flood_status}
+                    {activeSnap.weekly ? "CWC reservoir" : activeSnap.flood_status}
                   </span>
                 )}
               </div>
@@ -1286,7 +1286,7 @@ export function FloodMap({
             <div className="space-y-2 rounded-lg border border-border/70 bg-secondary/35 p-2.5 text-[11px]">
               <div className="flex items-center justify-between text-[10px] uppercase tracking-wider text-muted-foreground font-semibold">
                 <span>
-                  {snapshot?.mode === "live" ? "Live PMD FFD Reading" : `Date: ${snapshot?.date}`}
+                  {snapshot?.mode !== "live" ? `Date: ${snapshot?.date}` : activeStation.country === "India" ? "CWC weekly bulletin" : "Live PMD FFD Reading"}
                 </span>
                 {activeSnap.obs_time && <span className="font-mono">{activeSnap.obs_time}</span>}
               </div>
@@ -1295,10 +1295,20 @@ export function FloodMap({
                 {activeStation.country === "Pakistan" && (
                   snapshot?.mode === "live" ? (
                     <>
+                      {activeSnap.us_cusecs != null && (
+                        <div>
+                          <span className="text-muted-foreground font-sans block text-[10px]">Inflow</span>
+                          <span className="font-bold">{activeSnap.us_cusecs.toLocaleString()} cs</span>
+                        </div>
+                      )}
                       <div>
-                        <span className="text-muted-foreground font-sans block text-[10px]">Live Discharge</span>
+                        <span className="text-muted-foreground font-sans block text-[10px]">
+                          {activeSnap.flow_kind === "discharge" ? "Discharge" : "Outflow"}
+                        </span>
                         <span className="font-bold text-foreground">
-                          {activeSnap.ds_cusecs != null ? `${activeSnap.ds_cusecs.toLocaleString()} cs` : "No record"}
+                          {activeSnap.flow_kind === "discharge" && activeSnap.peak_cusecs != null
+                            ? `${activeSnap.peak_cusecs.toLocaleString()} cs`
+                            : activeSnap.ds_cusecs != null ? `${activeSnap.ds_cusecs.toLocaleString()} cs` : "No record"}
                         </span>
                       </div>
                       <div>
@@ -1342,7 +1352,7 @@ export function FloodMap({
                             ? `${activeSnap.level_ft.toFixed(2)} ft`
                             : "—"
                           : activeSnap.level_m != null
-                          ? `${activeSnap.level_m.toFixed(2)} m`
+                          ? `${activeSnap.level_m.toFixed(activeSnap.weekly ? 3 : 2)} m`
                           : "—"}
                       </span>
                     </div>
@@ -1356,8 +1366,20 @@ export function FloodMap({
                           : activeSnap.max_level_m != null
                           ? `${activeSnap.max_level_m.toFixed(2)} m`
                           : "—"}
-                        {activeSnap.fill_pct != null ? ` (${activeSnap.fill_pct}%)` : ""}
+                        {!activeSnap.weekly && activeSnap.fill_pct != null ? ` (${activeSnap.fill_pct}%)` : ""}
                       </span>
+                    </div>
+                  </>
+                )}
+                {activeSnap.weekly && (
+                  <>
+                    <div>
+                      <span className="text-muted-foreground font-sans block text-[10px]">Live storage</span>
+                      <strong>{activeSnap.storage_bcm != null ? `${activeSnap.storage_bcm.toFixed(3)} BCM` : "—"}</strong>
+                    </div>
+                    <div>
+                      <span className="text-muted-foreground font-sans block text-[10px]">Capacity filled</span>
+                      <strong>{activeSnap.fill_pct != null ? `${activeSnap.fill_pct.toFixed(1)}%` : "—"}</strong>
                     </div>
                   </>
                 )}
@@ -1385,8 +1407,10 @@ export function FloodMap({
                 </div>
               ) : (
                 <div className="border-t border-border/60 pt-1.5 text-[10px] text-muted-foreground">
-                  India CWC reports water level (m) only — no cusecs discharge flood tier applies
-                  {activeSnap.level_margin_m != null ? ` (${activeSnap.level_margin_m.toFixed(2)} m below FRL)` : ""}.
+                  {snapshot?.mode !== "live" ? "CWC historical water level" : activeSnap.weekly
+                    ? `CWC via wrislib${activeSnap.stale ? " · Older reading" : ""}`
+                    : snapshot.station_pages_loaded ? "No recent CWC reading" : "Checking CWC bulletins…"}
+                  {activeSnap.level_margin_m != null && ` · ${Math.abs(activeSnap.level_margin_m).toFixed(2)} m ${activeSnap.level_margin_m >= 0 ? "below" : "above"} FRL`}
                 </div>
               )}
 
@@ -1490,7 +1514,7 @@ export function FloodMap({
             {onInspectStationHistory ? (
               <Button size="sm" className="h-7 text-[11px] flex-1" onClick={() => onInspectStationHistory(activeStation)}>
                 <BarChart2 className="h-3.5 w-3.5" />
-                Hydro &amp; Weather Chart
+                {snapshot?.mode !== "live" ? "Hydro & Weather Chart" : activeStation.country === "India" ? "Weekly storage" : "Daily flow trends"}
               </Button>
             ) : (
               <Button
@@ -1505,7 +1529,7 @@ export function FloodMap({
                 }
               >
                 <BarChart2 className="h-3.5 w-3.5" />
-                Station History
+                {snapshot?.mode !== "live" ? "Station History" : activeStation.country === "India" ? "Weekly storage" : "Daily flow trends"}
               </Button>
             )}
             <Button

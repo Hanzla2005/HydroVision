@@ -68,9 +68,9 @@ export const hydroApi = {
     return data;
   },
 
-  async getLivePakistan(refresh = false): Promise<HistoricalSnapshotResponse> {
+  async getLivePakistan(refresh = false, quick = false): Promise<HistoricalSnapshotResponse> {
     const { data } = await client().get<HistoricalSnapshotResponse>("/api/live/pakistan", {
-      params: refresh ? { refresh: true } : undefined,
+      params: { refresh, quick },
     });
     return data;
   },

@@ -1,3 +1,6 @@
+import { IndiaReservoirs } from "@/components/historical/IndiaReservoirs";
+import { FfdTrends, FlowWeek } from "@/components/historical/FfdTrends";
+import { useLivePakistan } from "@/hooks/useLivePakistan";
 import React, { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
@@ -6,13 +9,14 @@ import {
   BarChart2,
   CloudRain,
   Database,
+  Download,
   GitBranch,
   Globe2,
   RefreshCw,
   Table as TableIcon,
   Waves,
 } from "lucide-react";
-import { hydroApi } from "@/services/api";
+import { getApiBaseUrl, hydroApi } from "@/services/api";
 import type {
   BasinNetworkResponse,
   BasinStation,
@@ -48,15 +52,15 @@ function trendBadge(trend?: "up" | "down" | "right" | null, label?: string | nul
 
 export function DashboardPage() {
   const navigate = useNavigate();
+  const indiaRef = useRef<HTMLDivElement>(null);
+  const trendRef = useRef<HTMLDivElement>(null);
   const detailRef = useRef<HTMLDivElement>(null);
 
   const [mode, setMode] = useState<"live" | "historical">("live");
   const [network, setNetwork] = useState<BasinNetworkResponse | null>(null);
   const [histSummary, setHistSummary] = useState<HistoricalSummaryResponse | null>(null);
 
-  const [liveSnapshot, setLiveSnapshot] = useState<HistoricalSnapshotResponse | null>(null);
-  const [liveLoading, setLiveLoading] = useState(false);
-  const [liveError, setLiveError] = useState<string | null>(null);
+  const { liveSnapshot, liveLoading, liveError, fetchLive } = useLivePakistan();
 
   const [selectedDate, setSelectedDate] = useState<string>("");
   const [histSnapshot, setHistSnapshot] = useState<HistoricalSnapshotResponse | null>(null);
@@ -68,22 +72,6 @@ export function DashboardPage() {
   const [bottomTab, setBottomTab] = useState<string>("table");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-
-  const fetchLive = async (forceRefresh = false) => {
-    setLiveLoading(true);
-    setLiveError(null);
-    try {
-      const liveRes = await hydroApi.getLivePakistan(forceRefresh);
-      setLiveSnapshot(liveRes);
-      return liveRes;
-    } catch (err: any) {
-      const msg = err?.response?.data?.detail || err?.message || "PMD FFD live feed unavailable.";
-      setLiveError(msg);
-      return null;
-    } finally {
-      setLiveLoading(false);
-    }
-  };
 
   const loadInitial = async () => {
     setLoading(true);
@@ -104,12 +92,7 @@ export function DashboardPage() {
       ]);
       setHistSnapshot(initHistSnap);
 
-      if (liveRes) {
-        setMode("live");
-        if (liveRes.summary.peak_discharge?.id) {
-          setChartStationId(liveRes.summary.peak_discharge.id);
-        }
-      } else {
+      if (!liveRes) {
         setMode("historical");
         if (initHistSnap.summary.peak_discharge?.id) {
           setChartStationId(initHistSnap.summary.peak_discharge.id);
@@ -186,6 +169,14 @@ export function DashboardPage() {
 
   const ss = activeSnapshot.summary;
   const ns = network.summary;
+  const pakistan = activeSnapshot.stations.filter((s) => s.country === "Pakistan");
+  const trendStation = pakistan.find((s) => s.id === chartStationId) ?? pakistan[0];
+  const inspectStation = (st: BasinStation) => {
+    handleSelectStation(st);
+    if (!isLive) setBottomTab("charts");
+    const target = !isLive ? detailRef : st.country === "India" ? indiaRef : trendRef;
+    target.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
   const liveTarbela = isLive ? activeSnapshot.stations.find((s) => s.id === "tarbela") : null;
   const liveMangla = isLive ? activeSnapshot.stations.find((s) => s.id === "mangla") : null;
 
@@ -265,12 +256,12 @@ export function DashboardPage() {
               <div className="mt-1.5 text-2xl font-bold font-mono tracking-tight">
                 {ss.stations_in_flood}{" "}
                 <span className="text-sm font-normal text-muted-foreground">
-                  / {ss.active_hydro_stations} {isLive ? "PK live" : "active"}
+                  / {isLive ? ss.active_pakistan_stations : ss.active_hydro_stations} {isLive ? "PK live" : "active"}
                 </span>
               </div>
               <div className="mt-1 text-[11px] text-muted-foreground">
                 {isLive
-                  ? `${ns.pakistan_points} Pakistan FFC live · ${ns.india_points} India CWC archive`
+                  ? `${ss.active_pakistan_stations} Pakistan PMD · ${liveLoading ? "Checking CWC…" : `${ss.active_indian_reservoirs} India CWC`}`
                   : `${ns.total_points} stations (${ns.pakistan_points} FFC · ${ns.india_points} CWC)`}
               </div>
             </div>
@@ -388,6 +379,23 @@ export function DashboardPage() {
         )}
       </div>
 
+      {isLive && (
+        <div ref={indiaRef}>
+          <IndiaReservoirs stations={activeSnapshot.stations.filter((s) => s.country === "India")} loading={liveLoading} />
+        </div>
+      )}
+
+      {isLive && trendStation && (
+        <div ref={trendRef}>
+          <FfdTrends
+            station={trendStation}
+            stations={pakistan}
+            onSelect={setChartStationId}
+            loading={liveLoading}
+          />
+        </div>
+      )}
+
       {/* Hero Interactive Indus Basin River State Map */}
       <Card className="overflow-hidden">
         <CardHeader className="py-3.5 px-5 border-b border-border/70 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
@@ -396,15 +404,15 @@ export function DashboardPage() {
             <div>
               <CardTitle className="text-sm font-semibold flex flex-wrap items-center gap-2">
                 <span>
-                  Indus Basin River State Map ({isLive ? "Live Pakistan PMD FFD" : `${ns.total_points} Points`}) —{" "}
+                  Indus Basin River State Map ({isLive ? "PMD & CWC" : `${ns.total_points} Points`}) —{" "}
                   <span className="font-mono text-primary">
-                    {isLive ? activeSnapshot.updated_pkt : activeSnapshot.date}
+                    {isLive ? `PMD · ${activeSnapshot.updated_pkt}` : activeSnapshot.date}
                   </span>
                 </span>
               </CardTitle>
               <CardDescription className="text-[11px]">
                 {isLive
-                  ? "Live outflow & dam levels fetched directly from ffd.pmd.gov.pk (WAPDA & provincial irrigation departments)"
+                  ? "Pakistan river flows from PMD FFD and weekly Indian reservoir levels from CWC. Select a station for its observation date."
                   : "Official PMD/FFD flood severity limits · Click any station to trace upstream/downstream flow"}
               </CardDescription>
             </div>
@@ -436,13 +444,7 @@ export function DashboardPage() {
             snapshot={activeSnapshot}
             selectedStationId={selectedStation?.id || null}
             onSelectStation={handleSelectStation}
-            onInspectStationHistory={(st) => {
-              setChartStationId(st.id);
-              setBottomTab("charts");
-              window.setTimeout(() => {
-                detailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-              }, 80);
-            }}
+            onInspectStationHistory={inspectStation}
             heightClass="h-[660px] rounded-none border-0"
           />
         </CardContent>
@@ -452,11 +454,11 @@ export function DashboardPage() {
       <div ref={detailRef}>
         <Tabs value={bottomTab} onValueChange={setBottomTab} className="w-full">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-            <TabsList>
+            <TabsList className="h-auto flex-wrap justify-start">
               <TabsTrigger value="table">
                 <TableIcon className="h-3.5 w-3.5 mr-1.5" />
                 {isLive
-                  ? `Live Hydro & Weather (${ns.total_points})`
+                  ? `Live Pakistan (${ns.pakistan_points})`
                   : `${ns.total_points}-Station Daily Readings (${activeSnapshot.date})`}
               </TabsTrigger>
               <TabsTrigger value="weather">
@@ -465,10 +467,22 @@ export function DashboardPage() {
               </TabsTrigger>
               <TabsTrigger value="charts">
                 <BarChart2 className="h-3.5 w-3.5 mr-1.5" />
-                Station History Charts
+                Archive Charts
               </TabsTrigger>
             </TabsList>
 
+            {bottomTab === "table" && isLive && activeSnapshot.station_pages_loaded && !activeSnapshot.storage_warning && (
+              <div className="flex flex-wrap gap-2">
+                {(["live", "history"] as const).map((dataset) => (
+                  <Button asChild variant="outline" size="sm" key={dataset}>
+                    <a href={`${getApiBaseUrl()}/api/live/pakistan/export?dataset=${dataset}`} download>
+                      <Download className="h-3.5 w-3.5" />
+                      {dataset === "live" ? "Live CSV" : "History CSV"}
+                    </a>
+                  </Button>
+                ))}
+              </div>
+            )}
             {bottomTab === "charts" && (
               <select
                 value={chartStationId}
@@ -496,8 +510,10 @@ export function DashboardPage() {
                           <th className="py-2.5 px-2.5">Station</th>
                           <th className="py-2.5 px-2.5">River</th>
                           <th className="py-2.5 px-2.5">PMD Status</th>
-                          <th className="py-2.5 px-2.5 text-right">Live Discharge (cs)</th>
-                          <th className="py-2.5 px-2.5">Trend</th>
+                          <th className="py-2.5 px-2.5 text-right">Inflow (cs)</th>
+                          <th className="py-2.5 px-2.5 text-right">Outflow / discharge (cs)</th>
+                          <th className="py-2.5 px-2.5">PMD trend</th>
+                          <th className="py-2.5 px-2.5">7-day flow</th>
                           <th className="py-2.5 px-2.5 text-right">Level (ft)</th>
                           <th className="py-2.5 px-2.5 text-right">Temp</th>
                           <th className="py-2.5 px-2.5 text-right">RH2M</th>
@@ -506,13 +522,12 @@ export function DashboardPage() {
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-border/50">
-                        {activeSnapshot.stations.map((st) => (
+                        {pakistan.map((st) => (
                           <tr
                             key={st.id}
                             onClick={() => {
                               const base = network.stations.find((x) => x.id === st.id) || null;
-                              handleSelectStation(base);
-                              setBottomTab("charts");
+                              if (base) inspectStation(base);
                             }}
                             className="cursor-pointer hover:bg-secondary/35 transition-colors"
                           >
@@ -526,10 +541,10 @@ export function DashboardPage() {
                                   )}
                                   style={{ backgroundColor: st.flood_status_color }}
                                 />
-                                {st.name}
-                                {st.country === "India" && (
-                                  <span className="text-[10px] font-normal text-muted-foreground">(India CWC)</span>
-                                )}
+                                <button type="button" className="whitespace-nowrap hover:underline" aria-label={`Show trends for ${st.name}`}>{st.name}</button>
+                              </div>
+                              <div className="mt-1 whitespace-nowrap text-[10px] text-muted-foreground">
+                                {st.stale && "Stale · "}{st.obs_time || "Time unavailable"}
                               </div>
                             </td>
                             <td className="py-2.5 px-2.5 text-muted-foreground">{st.river}</td>
@@ -542,17 +557,17 @@ export function DashboardPage() {
                               </span>
                             </td>
                             <td className="py-2.5 px-2.5 text-right font-mono font-semibold">
-                              {st.ds_cusecs != null ? (
-                                st.ds_cusecs.toLocaleString()
-                              ) : (
-                                <span className="font-sans text-[11px] font-normal text-muted-foreground">
-                                  No record
-                                </span>
-                              )}
+                              {st.us_cusecs?.toLocaleString() ?? "—"}
+                            </td>
+                            <td className="py-2.5 px-2.5 text-right font-mono font-semibold">
+                              {st.flow_kind === "discharge" && st.peak_cusecs != null
+                                ? <>{st.peak_cusecs.toLocaleString()} <span className="text-[10px] font-normal">discharge</span></>
+                                : st.ds_cusecs?.toLocaleString() ?? "—"}
                             </td>
                             <td className="py-2.5 px-2.5 text-[11px]">
                               {trendBadge(st.trend, st.trend_label)}
                             </td>
+                            <td className="px-2.5 py-1"><FlowWeek station={st} /></td>
                             <td className="py-2.5 px-2.5 text-right font-mono text-sky-400">
                               {st.level_ft != null ? `${st.level_ft.toFixed(2)} ft` : "—"}
                             </td>

@@ -402,7 +402,7 @@ export function BasinFlowDiagram({
             fontWeight="800"
             letterSpacing="0.06em"
           >
-            INDIA CWC — {ns.india_points} UPSTREAM STORAGE RESERVOIRS (2001–2022 ARCHIVE)
+            INDIA CWC · {ns.india_points} UPSTREAM RESERVOIRS · {snapshot?.mode === "live" ? "WEEKLY BULLETINS" : "2001–2022 ARCHIVE"}
           </text>
 
           {/* Soft Region Grouping Band for Lower Indus Combined Stem */}
@@ -563,7 +563,7 @@ export function BasinFlowDiagram({
                   : ""
                 : "";
             const valLabel = snap
-              ? snap.peak_cusecs != null && (snapshot?.mode !== "live" || snap.peak_cusecs > 0)
+              ? snap.peak_cusecs != null
                 ? `${Math.round(snap.peak_cusecs).toLocaleString()} cs${trGlyph}`
                 : snap.level_m != null
                 ? `${snap.level_m.toFixed(1)} m`
@@ -760,7 +760,7 @@ export function BasinFlowDiagram({
                     className="inline-flex rounded-full px-2 py-0.5 text-[10px] font-semibold text-white"
                     style={{ backgroundColor: activeSnap.flood_status_color }}
                   >
-                    {activeSnap.flood_status}
+                    {activeSnap.weekly ? "CWC reservoir" : activeSnap.flood_status}
                   </span>
                 )}
               </div>
@@ -769,6 +769,14 @@ export function BasinFlowDiagram({
               </span>
             </div>
 
+            {activeSnap?.weekly && (
+              <div className="flex flex-wrap gap-3 text-xs tabular-nums">
+                <span>CWC · {activeSnap.obs_time}{activeSnap.stale && " · Older reading"}</span>
+                {activeSnap.fill_pct != null && <strong>{activeSnap.fill_pct.toFixed(1)}% full</strong>}
+                {activeSnap.storage_bcm != null && <span>{activeSnap.storage_bcm.toFixed(3)} BCM</span>}
+                {activeSnap.level_m != null && <span>{activeSnap.level_m.toFixed(3)} m</span>}
+              </div>
+            )}
             {activeSnap &&
               (activeSnap.weather.t2m_c != null ||
                 activeSnap.weather.rh2m_pct != null ||

@@ -24,6 +24,10 @@ export function LiveModeBanner({
   onRefreshLive,
 }: LiveModeBannerProps) {
   const isLive = mode === "live";
+  const incomplete = liveSnapshot?.station_pages_loaded && liveSnapshot.stations.filter(
+    (station) => station.country === "Pakistan" && (!station.station_page_reading || !station.daily?.length || station.daily_stale)
+  );
+  const warning = liveSnapshot?.stale_cache_warning || liveSnapshot?.storage_warning || liveError;
 
   return (
     <div
@@ -95,7 +99,7 @@ export function LiveModeBanner({
                     isLive ? "text-emerald-50/90" : "text-muted-foreground"
                   )}
                 >
-                  Current PMD FFD rivers &amp; live weather
+                  PMD flows · CWC storage · Weather
                 </div>
               </div>
             </button>
@@ -161,7 +165,7 @@ export function LiveModeBanner({
                   <>
                     <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/40 bg-emerald-500/12 px-2.5 py-1 font-semibold text-emerald-700 dark:text-emerald-400">
                       <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-                      Showing Live Data
+                      {liveSnapshot.stale_cache_warning ? "Cached readings" : liveLoading ? "Updating readings…" : "Showing Live Data"}
                     </span>
                     <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] font-mono text-muted-foreground">
                       {liveSnapshot.updated_pkt && (
@@ -232,6 +236,12 @@ export function LiveModeBanner({
           )}
         </div>
       </div>
+      {isLive && liveSnapshot && (warning || (incomplete && incomplete.length > 0)) && (
+        <p role="status" className="border-t px-4 py-2 text-xs text-amber-700 dark:text-amber-400">
+          {warning}
+          {incomplete && incomplete.length > 0 && ` Some readings or daily tables could not be updated for ${incomplete.map((s) => s.name).join(", ")}.`}
+        </p>
+      )}
     </div>
   );
 }

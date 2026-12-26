@@ -1,3 +1,4 @@
+import { useLivePakistan } from "@/hooks/useLivePakistan";
 import React, { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import {
@@ -33,9 +34,7 @@ export function LiveMapPage() {
   const [network, setNetwork] = useState<BasinNetworkResponse | null>(null);
   const [histSummary, setHistSummary] = useState<HistoricalSummaryResponse | null>(null);
 
-  const [liveSnapshot, setLiveSnapshot] = useState<HistoricalSnapshotResponse | null>(null);
-  const [liveLoading, setLiveLoading] = useState(false);
-  const [liveError, setLiveError] = useState<string | null>(null);
+  const { liveSnapshot, liveLoading, liveError, fetchLive } = useLivePakistan();
 
   const [selectedDate, setSelectedDate] = useState<string>(dateParam || "");
   const [histSnapshot, setHistSnapshot] = useState<HistoricalSnapshotResponse | null>(null);
@@ -48,21 +47,6 @@ export function LiveMapPage() {
   const [pointFilter, setPointFilter] = useState<"all" | "flooded" | "storage" | "pass_through">("all");
   const [query, setQuery] = useState("");
   const [selectedStation, setSelectedStation] = useState<BasinStation | null>(null);
-
-  const fetchLive = async (forceRefresh = false) => {
-    setLiveLoading(true);
-    setLiveError(null);
-    try {
-      const res = await hydroApi.getLivePakistan(forceRefresh);
-      setLiveSnapshot(res);
-      return res;
-    } catch (err: any) {
-      setLiveError(err?.response?.data?.detail || err?.message || "PMD FFD live feed unavailable.");
-      return null;
-    } finally {
-      setLiveLoading(false);
-    }
-  };
 
   useEffect(() => {
     setLoading(true);
@@ -78,9 +62,7 @@ export function LiveMapPage() {
           hydroApi.getHistoricalSnapshot(initDate),
         ]);
         setHistSnapshot(snap);
-        if (!dateParam && liveRes) {
-          setMode("live");
-        } else if (!liveRes) {
+        if (!liveRes) {
           setMode("historical");
         }
       })
@@ -189,9 +171,8 @@ export function LiveMapPage() {
           <span>
             {isLive ? (
               <>
-                Live Pakistan readings fetched from{" "}
-                <strong className="text-foreground">PMD Flood Forecasting Division</strong> (
-                <span className="font-mono text-emerald-400">{activeSnapshot?.updated_pkt}</span>).
+                Pakistan · PMD FFD <span className="font-mono text-emerald-400">{activeSnapshot?.updated_pkt}</span>
+                {" · "}India · CWC weekly reservoir bulletins
               </>
             ) : (
               <>
@@ -304,10 +285,13 @@ export function LiveMapPage() {
                               <Navigation className="h-2.5 w-2.5 text-muted-foreground shrink-0" />
                             )}
                             <span className="truncate">
-                              {st.river} · {sn?.flood_status || "No Data"}
+                              {st.river} · {isLive && st.country === "India" && sn?.obs_time ? sn.obs_time : sn?.flood_status || "No Data"}
                             </span>
                           </span>
                           <span className="font-mono flex items-center gap-1.5 shrink-0">
+                            {isLive && st.country === "India" && sn?.fill_pct != null && (
+                              <span className="text-violet-500">{sn.fill_pct.toFixed(1)}%</span>
+                            )}
                             {sn?.weather.t2m_c != null && (
                               <span className="text-orange-400 flex items-center gap-0.5">
                                 <Thermometer className="h-2.5 w-2.5" />

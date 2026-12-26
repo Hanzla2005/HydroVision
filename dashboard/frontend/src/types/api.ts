@@ -136,7 +136,29 @@ export interface HistoricalSummaryResponse {
   }>;
 }
 
+export interface FfdDailyReading {
+  date: string;
+  inflow: number | null;
+  outflow: number | null;
+  discharge: number | null;
+  level_ft: number | null;
+  storage_maf: number | null;
+}
+
 export interface HistoricalStationSnapshot {
+  storage_bcm?: number | null;
+  bulletin_fallback?: boolean;
+  weekly?: Array<{
+    date: string;
+    storage_pct: number | null;
+    storage_bcm: number | null;
+    level_m: number | null;
+  }>;
+  ffd_url?: string;
+  daily?: FfdDailyReading[];
+  daily_stale?: boolean;
+  station_page_reading?: boolean;
+  flow_kind?: "inflow" | "outflow" | "discharge";
   num: number;
   id: string;
   name: string;
@@ -203,6 +225,8 @@ export interface HistoricalSnapshotResponse {
   fetched_at?: string;
   cached?: boolean;
   stale_cache_warning?: string;
+  station_pages_loaded?: boolean;
+  storage_warning?: string;
   headline?: string;
   national_status?: string;
   national_status_color?: string;
@@ -211,6 +235,8 @@ export interface HistoricalSnapshotResponse {
   next_date: string;
   summary: {
     active_hydro_stations: number;
+    active_pakistan_stations?: number;
+    active_indian_reservoirs?: number;
     active_weather_stations?: number;
     total_stations: number;
     stations_in_flood: number;

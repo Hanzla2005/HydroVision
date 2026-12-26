@@ -1,3 +1,6 @@
+import { IndiaReservoirs } from "@/components/historical/IndiaReservoirs";
+import { FfdTrends } from "@/components/historical/FfdTrends";
+import { useLivePakistan } from "@/hooks/useLivePakistan";
 import React, { useEffect, useMemo, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
@@ -51,9 +54,7 @@ export function RiverNetworkPage() {
   const [network, setNetwork] = useState<BasinNetworkResponse | null>(null);
   const [histSummary, setHistSummary] = useState<HistoricalSummaryResponse | null>(null);
   const [peaks, setPeaks] = useState<HistoricalPeaksResponse | null>(null);
-  const [liveSnapshot, setLiveSnapshot] = useState<HistoricalSnapshotResponse | null>(null);
-  const [liveLoading, setLiveLoading] = useState(false);
-  const [liveError, setLiveError] = useState<string | null>(null);
+  const { liveSnapshot, liveLoading, liveError, fetchLive } = useLivePakistan();
   const [selectedDate, setSelectedDate] = useState<string>(initialDateParam || "");
   const [snapshot, setSnapshot] = useState<HistoricalSnapshotResponse | null>(null);
   const [snapLoading, setSnapLoading] = useState(false);
@@ -65,28 +66,15 @@ export function RiverNetworkPage() {
   const [search, setSearch] = useState("");
   const [loading, setLoading] = useState(true);
 
-  const fetchLive = async (forceRefresh = false) => {
-    setLiveLoading(true);
-    setLiveError(null);
-    try {
-      const res = await hydroApi.getLivePakistan(forceRefresh);
-      setLiveSnapshot(res);
-      return res;
-    } catch (err: any) {
-      setLiveError(err?.response?.data?.detail || err?.message || "PMD FFD live feed unavailable.");
-      return null;
-    } finally {
-      setLiveLoading(false);
-    }
-  };
-
   useEffect(() => {
+    let active = true;
     Promise.all([
       hydroApi.getNetwork(),
       hydroApi.getHistoricalSummary(),
       hydroApi.getHistoricalPeaks(),
     ])
       .then(async ([n, hSum, pk]) => {
+        if (!active) return;
         setNetwork(n);
         setHistSummary(hSum);
         setPeaks(pk);
@@ -100,11 +88,14 @@ export function RiverNetworkPage() {
           fetchLive(false),
           hydroApi.getHistoricalSnapshot(initDate),
         ]);
+        if (!active) return;
         setSnapshot(snap);
-        if (!initialDateParam && liveRes) setMode("live");
-        else if (!liveRes) setMode("historical");
+        if (!liveRes) setMode("historical");
       })
-      .finally(() => setLoading(false));
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => { active = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -154,6 +145,7 @@ export function RiverNetworkPage() {
 
   const ns = network.summary;
   const activeSnap = mode === "live" && liveSnapshot ? liveSnapshot : snapshot;
+  const chartStation = activeSnap?.stations.find((s) => s.id === (selectedStation?.id || "tarbela"));
   const isLive = mode === "live" && Boolean(liveSnapshot);
 
   return (
@@ -197,7 +189,7 @@ export function RiverNetworkPage() {
 
       <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-          <TabsList>
+          <TabsList className="h-auto flex-wrap justify-start">
             <TabsTrigger value="diagram">
               <GitBranch className="h-3.5 w-3.5 mr-1.5" />
               Confluence Flow Diagram
@@ -244,7 +236,7 @@ export function RiverNetworkPage() {
               <CardTitle className="text-base">
                 Indus Basin Natural River Confluences —{" "}
                 <span className="font-mono text-primary">
-                  {isLive ? `LIVE · ${activeSnap?.updated_pkt}` : selectedDate}
+                  {isLive ? `PMD · ${activeSnap?.updated_pkt}` : selectedDate}
                 </span>
               </CardTitle>
               <CardDescription>
@@ -275,11 +267,17 @@ export function RiverNetworkPage() {
           )}
         </TabsContent>
 
-        <TabsContent value="charts">
+        <TabsContent value="charts" className="space-y-4">
+          {isLive && chartStation?.country === "India" && (
+            <IndiaReservoirs stations={[chartStation]} loading={liveLoading} />
+          )}
+          {isLive && chartStation?.country === "Pakistan" && (
+            <FfdTrends station={chartStation} loading={liveLoading} />
+          )}
           <StationHistoryCharts
             stationId={selectedStation?.id || "tarbela"}
             centerDate={selectedDate}
-            onJumpToDate={setSelectedDate}
+            onJumpToDate={(date) => { setSelectedDate(date); setMode("historical"); }}
           />
         </TabsContent>
 

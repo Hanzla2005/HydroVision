@@ -35,3 +35,6 @@ backend/storage/historical_hydro.db-shm
 # Tests & local scripts
 backend/tests/
 start.sh
+
+# Rolling PMD station records
+backend/storage/ffd_*.csv*
